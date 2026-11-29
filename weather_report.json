@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-11-28T15:45:00+00:00",
-            "temperature_f": 51.8,
-            "temperature_c": 11,
-            "humidity": 53.831404997309,
-            "wind_speed_mph": 53.875908,
+            "timestamp": "2026-11-29T03:45:00+00:00",
+            "temperature_f": 46.4,
+            "temperature_c": 8,
+            "humidity": 70.697540658389,
+            "wind_speed_mph": 37.286316,
             "wind_direction": 250,
             "description": "Partly Cloudy"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Today",
-                "startTime": "2026-11-28T10:00:00-05:00",
-                "endTime": "2026-11-28T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 51,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 3
-                },
-                "windSpeed": "12 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-                "shortForecast": "Partly Sunny",
-                "detailedForecast": "Partly sunny, with a high near 51. West wind around 12 mph, with gusts as high as 23 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-11-28T18:00:00-05:00",
+                "startTime": "2026-11-28T23:00:00-05:00",
                 "endTime": "2026-11-29T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 39,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 11
+                    "value": 3
                 },
                 "windSpeed": "8 mph",
                 "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 39. West wind around 8 mph."
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 39. West wind around 8 mph."
+            },
+            {
+                "number": 2,
+                "name": "Sunday",
+                "startTime": "2026-11-29T06:00:00-05:00",
+                "endTime": "2026-11-29T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 54,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 1
+                },
+                "windSpeed": "3 to 7 mph",
+                "windDirection": "SW",
+                "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 54. Southwest wind 3 to 7 mph."
             }
         ]
     },
-    "weather_report": "Boston greets the day with a mix of charm and coolness, the skies partly draped in cottony clouds, allowing patches of vibrant blue to peek through. A light west wind dances playfully, ushering in a refreshing chill that makes one appreciate the cozy embrace of a well-chosen jacket. Today\u2019s highs flirt modestly with the low fiftys, and as the day wanes into evening, the temperature will settle into the forties, wrapped in a blanket of soft gray, inviting you to find comfort within four walls or perhaps a local caf\u00e9.\n\nFor those venturing out, a layered approach to clothing serves as your best ally\u2014think a snug sweater paired with a stylish coat that protects against the brisk air yet allows you to showcase your personal flair. As the afternoon unfolds, consider jaunts to the local green spaces, where the rustling leaves whisper tales of the season and the weather calls for simple enjoyment\u2014perhaps a leisurely walk by the river, or the delight of sipping a warm beverage while watching the world go by. Engage in the quiet joy of nature or the simple pleasure of gathering with friends as day bleeds into night, and remember that beneath the clouds, there\u2019s always a sense of promise waiting to be uncovered.",
-    "color_code": "#A9C0D9",
-    "timestamp": "2026-11-28 11:10:39"
+    "weather_report": "As the night descends softly over Boston, the city basks in a tranquility punctuated only by the gentle whisper of the west wind. The atmosphere is characterized by a veil of scattered clouds that paint the sky with mysterious shadows, the temperature resting comfortably at a mild 39 degrees. It is a fitting backdrop for reflective moments\u2014an evening to wrap oneself in a warm layer, perhaps a favorite scarf against the cool caress of the air. The world outside is under the watchful gaze of bright city lights, shimmering faintly against the dark canvas.\n\nAs dawn approaches tomorrow, Boston will greet the sun with vibrant enthusiasm. A sunny day awaits, inviting residents to embrace the embrace of warmth as the temperature rises to a promising 54 degrees. The southwest winds will rustle through the trees, carrying with them an invigorating spirit. This pleasant weather recommends a stroll through the city\u2019s storied streets, where a quiet coffee shop could provide a perfect retreat for a leisurely morning. A light jacket ought to suffice, offering both comfort and style as one moves from the crispness of the morning to the gentle embrace of the afternoon sun. Whether it\u2019s a casual walk along the waterfront or a stop at a local market, the day\u2019s conditions promise a delightful opportunity to simply be and enjoy the unfolding beauty of Boston.",
+    "color_code": "#B5D99C",
+    "timestamp": "2026-11-28 23:12:51"
 }
