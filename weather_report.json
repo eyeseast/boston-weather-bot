@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-11-29T06:25:00+00:00",
-            "temperature_f": 46.4,
-            "temperature_c": 8,
-            "humidity": 70.697540658389,
-            "wind_speed_mph": 16.589592000000003,
-            "wind_direction": 240,
-            "description": "Mostly Cloudy"
+            "timestamp": "2026-11-29T11:30:00+00:00",
+            "temperature_f": 41.0,
+            "temperature_c": 5,
+            "humidity": 75.347181209711,
+            "wind_speed_mph": 12.401928,
+            "wind_direction": 250,
+            "description": "Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-11-29T03:00:00-05:00",
-                "endTime": "2026-11-29T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 40,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 1
-                },
-                "windSpeed": "8 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 40. West wind around 8 mph."
-            },
-            {
-                "number": 2,
-                "name": "Sunday",
-                "startTime": "2026-11-29T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-11-29T07:00:00-05:00",
                 "endTime": "2026-11-29T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 55,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 0
                 },
                 "windSpeed": "3 to 7 mph",
                 "windDirection": "SW",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
                 "shortForecast": "Sunny",
                 "detailedForecast": "Sunny, with a high near 55. Southwest wind 3 to 7 mph."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-11-29T18:00:00-05:00",
+                "endTime": "2026-11-30T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 41,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 60
+                },
+                "windSpeed": "5 to 8 mph",
+                "windDirection": "S",
+                "icon": "https://api.weather.gov/icons/land/night/bkn/rain,60?size=medium",
+                "shortForecast": "Mostly Cloudy then Chance Light Rain",
+                "detailedForecast": "A chance of rain between 3am and 5am, then rain likely and patchy fog. Mostly cloudy. Low around 41, with temperatures rising to around 47 overnight. South wind 5 to 8 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible."
             }
         ]
     },
-    "weather_report": "As Boston greets the early hours, a veil of clarity lies over the city, punctuated by a crispness in the air that only this season can provide. The night is mostly clear, heralding a low temperature that dips softly to around 40 degrees. The subtle west wind, brushing through at a gentle pace, offers an invigorating touch that promises a refreshing start, setting the stage for a day that will soon unfold in bright hues.\n\nSunday brings with it the sweetness of sunshine, as the skies open up to a radiant display, where warmth rises to a comfortable 55 degrees. A soft southwest wind dances with the late autumn chill. It promises to be a pleasant day, ideal for wandering through the city\u2019s storied streets or perhaps savoring a quiet moment at your favorite caf\u00e9 with a warm brew. Dress in layers to embrace the coolness of the morning while preparing to bask in the gentle warmth of the sun later. Perhaps a light jacket paired with a cozy scarf would do well as you explore outdoor galleries or take a stroll along the waterfront, where the city's heartbeat echoes in the distance, inviting a leisurely engagement with the vibrant scene around you.",
-    "color_code": "#A1C6E7",
-    "timestamp": "2026-11-29 03:13:16"
+    "weather_report": "As the early hours of the day unfurl, Boston greets us with an invigorating clarity, wrapping itself in a gentle embrace of sunshine that dances at a brisk high near fifty-five degrees. The air is crisp, stirred only by a light southwesterly breeze whispering through the streets. This morning, while the sun casts a warm glow, one can sense the very essence of autumn lingering, hinting at the chill that will settle as night approaches. A quiet promise of rain looms in the ether, with twilight likely bringing a curtain of cloud and a subtle fog, perfect for those who find comfort in the coalesce of warmth and moisture.\n\nAs the day wanes, it may be wise to transition into layers that allow for comfort against the cool onset of evening, perhaps a cozy sweater paired with a favorite jacket. With the rain expected to grace us in the early hours of the night, an umbrella might serve as a loyal companion for those venturing out, particularly for a stroll to a local caf\u00e9, where the warm glow inside can offset the chill outside. This day offers a chance to savor a reflective afternoon walk or to seek out a quiet spot to indulge in reading as the skies shift. Make the most of this delicately shifting weather, embracing the tranquil beauty that Boston has to offer.",
+    "color_code": "#D6CBA8",
+    "timestamp": "2026-11-29 07:15:04"
 }
