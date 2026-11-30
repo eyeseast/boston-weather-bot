@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-11-30T07:50:00+00:00",
-            "temperature_f": 46.4,
-            "temperature_c": 8,
-            "humidity": 93.403401079213,
-            "wind_speed_mph": 20.696724000000003,
-            "wind_direction": 140,
-            "description": "Clear"
+            "timestamp": "2026-11-30T11:50:00+00:00",
+            "temperature_f": 53.6,
+            "temperature_c": 12,
+            "humidity": 93.602371756764,
+            "wind_speed_mph": 41.39344800000001,
+            "wind_direction": 170,
+            "description": "Light Rain"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-11-30T03:00:00-05:00",
-                "endTime": "2026-11-30T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 42,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 68
-                },
-                "windSpeed": "8 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/rain,70?size=medium",
-                "shortForecast": "Chance Light Rain",
-                "detailedForecast": "A chance of rain between 4am and 5am, then rain likely and patchy fog. Cloudy. Low around 42, with temperatures rising to around 49 overnight. Southeast wind around 8 mph. Chance of precipitation is 70%. New rainfall amounts less than a tenth of an inch possible."
-            },
-            {
-                "number": 2,
-                "name": "Monday",
-                "startTime": "2026-11-30T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-11-30T07:00:00-05:00",
                 "endTime": "2026-11-30T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 59,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 100
+                    "value": 98
                 },
-                "windSpeed": "9 to 15 mph",
+                "windSpeed": "10 to 15 mph",
                 "windDirection": "SW",
                 "icon": "https://api.weather.gov/icons/land/day/rain,100/rain,30?size=medium",
-                "shortForecast": "Rain",
-                "detailedForecast": "Rain and patchy fog before 1pm. Partly sunny, with a high near 59. Southwest wind 9 to 15 mph, with gusts as high as 37 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+                "shortForecast": "Light Rain",
+                "detailedForecast": "Rain and patchy fog before 1pm. Partly sunny, with a high near 59. Southwest wind 10 to 15 mph, with gusts as high as 37 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-11-30T18:00:00-05:00",
+                "endTime": "2026-12-01T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 32,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 0
+                },
+                "windSpeed": "8 to 13 mph",
+                "windDirection": "W",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": "Mostly clear, with a low around 32. West wind 8 to 13 mph, with gusts as high as 31 mph."
             }
         ]
     },
-    "weather_report": "In the stillness of Boston's early morning, an insistent blanket of clouds weaves itself around the city, draping it in a shroud of gray. The air feels damp with the promise of rain, as slightly reluctant droplets await their moment to fall, expected around dawn, mingling with a delicate fog that dances through the streets. Overnight temperatures will drift softly from a cool 42 degrees toward a muggier 49. A gentle breeze carries hints of the sea, flirting with a soft southeast wind, foretelling a day that may feel more raw than inviting.\n\nAs the morning unfurls, the forecasts hint at a continuation of the dreary weather; rain is anticipated with unwavering certainty until the early afternoon, enveloping the day in a cloak of dampness and mist. Later, as skies begin to clear, a patch of sunlight may pierce through the clouds, making room for a high near 59 degrees. With gusts swelling to 37 mph, the day should transition to a somewhat brisk afternoon. Given these conditions, dressing in layers is advisable\u2014perhaps a water-resistant jacket over a cozy sweater, alongside sturdy shoes to navigate the slick sidewalks. For those wishing to venture outside, it might be best to seek the solace of a caf\u00e9, where the aroma of freshly brewed coffee combats the chill, offering a cozy retreat. Alternatively, one might find joy in a stroll through the rainy landscape, the sound of raindrops punctuating the air as the city awakens to another day.",
-    "color_code": "#B0B3B8",
-    "timestamp": "2026-11-30 03:17:53"
+    "weather_report": "As dawn unfolds over Boston, the morning reveals a landscape shrouded in a gentle curtain of rain and fog. The air hangs heavy, weaving its moisture into the very fabric of the day. The forecast whispers of a high near 59, yet amid the brisk southwest winds, gusts sneak up to 37 miles per hour, reminding us of winter's encroachment. Beneath this thick, gray canopy, the colors of the city are muted, softening the familiar skyline as the rain drizzles down\u2014an invitation to linger indoors, perhaps with a warm mug of coffee or tea. \n\nAs the day progresses, those clouds may part slightly, offering glimpses of blue, though the chill will remain, dipping toward the low 30s tonight. A coat will prove essential, paired comfortably with a scarf and sturdy shoes, particularly if you indulge in a stroll through the damp streets or the serene parks, where the fall leaves may still cling to life. Today, consider the quiet pleasures of a nearby caf\u00e9, or perhaps a visit to a local bookstore, where the world pauses, and the atmosphere invites you to get lost in a good novel. The allure of experiencing the city through the rain's soft patter could be just what is needed to embrace this tranquil, wintry day.",
+    "color_code": "#B0B0B0",
+    "timestamp": "2026-11-30 07:16:56"
 }
