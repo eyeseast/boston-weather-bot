@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-11-30T19:10:00+00:00",
-            "temperature_f": 57.2,
-            "temperature_c": 14,
-            "humidity": 71.84904007654,
-            "wind_speed_mph": 37.286316,
-            "wind_direction": 270,
-            "description": "Cloudy"
+            "timestamp": "2026-12-01T00:00:00+00:00",
+            "temperature_f": 48.2,
+            "temperature_c": 9,
+            "humidity": 57.284355946112,
+            "wind_speed_mph": null,
+            "wind_direction": null,
+            "description": "Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-11-30T15:00:00-05:00",
-                "endTime": "2026-11-30T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 60,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 7
-                },
-                "windSpeed": "20 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny. High near 60, with temperatures falling to around 53 in the afternoon. West wind around 20 mph, with gusts as high as 40 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-11-30T18:00:00-05:00",
+                "startTime": "2026-11-30T19:00:00-05:00",
                 "endTime": "2026-12-01T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 33,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 0
                 },
                 "windSpeed": "12 to 18 mph",
                 "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 33. Northwest wind 12 to 18 mph, with gusts as high as 41 mph."
+                "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 33. Northwest wind 12 to 18 mph, with gusts as high as 40 mph."
+            },
+            {
+                "number": 2,
+                "name": "Tuesday",
+                "startTime": "2026-12-01T06:00:00-05:00",
+                "endTime": "2026-12-01T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 46,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 0
+                },
+                "windSpeed": "8 to 14 mph",
+                "windDirection": "NW",
+                "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
+                "shortForecast": "Sunny",
+                "detailedForecast": "Sunny, with a high near 46. Northwest wind 8 to 14 mph."
             }
         ]
     },
-    "weather_report": "As the afternoon sunlight filters through the thin veil of clouds over Boston, the air carries a briskness that speaks to the advancing winter. The temperature dances around a cool 60 degrees, gradually slipping into more tempered territory as the day wanes. A firm west wind rustles through the trees, creating a lively symphony of whispers that punctuate the day\u2019s clarity. While the sun's brightness instills a sense of warmth, the gusty winds and lower temperatures remind us of the season\u2019s encroaching chill, inviting us to don layered attire\u2014perhaps a cozy sweater beneath a jacket to embrace the coolness as it deepens.\n\nAs evening approaches, the skies promise to remain largely clear, allowing for the stars to emerge in their full glory after sunset. The brisk northwest winds will persist, adding a touch of exhilaration to any evening stroll or gathering. Such a day is perfect for a quiet walk along the Charles River or through the enchanting paths of the Public Garden, where one can breathe deeply of the fresh, crisp air. You might even find a quaint caf\u00e9 waiting with steaming drinks, offering a perfect retreat as twilight descends. Engage in a conversation with a friend or lose yourself in a good book against the backdrop of a cooling sky, letting the tranquility of this Boston afternoon wash over you.",
+    "weather_report": "As Boston settles into the evening, the air tingles with a brisk chill, cradled by clear skies and a solitary star or two flickering onto the horizon. The temperature dips into the lower reaches of coolness, inviting a soft layer of warmth\u2014perhaps a well-loved sweater or a cozy jacket should you step outside. The gusts of wind whisper through the streets, carrying the promise of a crisp winter night, where every breath feels rejuvenating and alive.\n\nTomorrow brings a bright expanse of sunshine, much like a painter's canvas coming to life with rich hues. Expect the day to unfold with clarity, a welcome invitation for a stroll through the neighborhoods or perhaps a leisurely coffee stop at a favorite caf\u00e9. Dress in layers to embrace both the chill of the morning and the refreshingly cool air that accompanies the sunny day. While not entirely warm, the sun will illuminate the sidewalks, making it a delightful time to explore local shops or enjoy the simple pleasure of watching the hustle of city life. With the trees standing bare and the cold enclosing you snugly, there's a tranquility in these mundane moments that connects you to the heart of the city.",
     "color_code": "#4A90E2",
-    "timestamp": "2026-11-30 15:11:11"
+    "timestamp": "2026-11-30 19:41:17"
 }
