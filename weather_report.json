@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-03T19:00:00+00:00",
-            "temperature_f": 57.2,
-            "temperature_c": 14,
-            "humidity": 47.470427887049,
-            "wind_speed_mph": 33.17918400000001,
-            "wind_direction": 210,
+            "timestamp": "2026-12-04T00:15:00+00:00",
+            "temperature_f": 50.0,
+            "temperature_c": 10,
+            "humidity": 61.777799823561,
+            "wind_speed_mph": 28.991520000000005,
+            "wind_direction": 230,
             "description": "Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-12-03T15:00:00-05:00",
-                "endTime": "2026-12-03T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 54,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 1
-                },
-                "windSpeed": "9 mph",
-                "windDirection": "SW",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny, with a high near 54. Southwest wind around 9 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-12-03T18:00:00-05:00",
+                "startTime": "2026-12-03T19:00:00-05:00",
                 "endTime": "2026-12-04T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 41,
@@ -53,10 +34,29 @@
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": "Mostly cloudy, with a low around 41. Southwest wind 5 to 9 mph, with gusts as high as 21 mph."
+            },
+            {
+                "number": 2,
+                "name": "Friday",
+                "startTime": "2026-12-04T06:00:00-05:00",
+                "endTime": "2026-12-04T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 52,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 2
+                },
+                "windSpeed": "3 to 7 mph",
+                "windDirection": "N",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+                "shortForecast": "Partly Sunny",
+                "detailedForecast": "Partly sunny. High near 52, with temperatures falling to around 45 in the afternoon. North wind 3 to 7 mph."
             }
         ]
     },
-    "weather_report": "In Boston, the afternoon unfolds with a gentle embrace of mostly sunny skies, casting a warm glow upon the day, a welcome phenomenon this time of year. The air is crisp, the thermometer hinting at a high approaching 54 degrees, while a soft southwest breeze nudges through at nine miles per hour. As the sun hangs low, lending an inviting brightness, there's a sense of serenity prevalent over the city, promising an uplifting transition into evening under a cloak of cloud. \n\nAs dusk settles, temperatures will dip to a notable 41 degrees, and the clouds will gradually gather, hinting at a cooler night ahead. The winds will calm slightly, offering gusts that dance playfully rather than chill, making an evening stroll quite feasible. For those venturing out, a layered approach to dressing would be prudent. Perhaps a light sweater beneath a jacket, and sturdy shoes would lend resilience to the brisk air. Seek out local caf\u00e9s or quiet parks for a simple respite; a cup of steaming tea or a peaceful walk among the rustling leaves could provide solace and warmth on this enchanting winter day.",
-    "color_code": "#A1C6EA",
-    "timestamp": "2026-12-03 15:12:44"
+    "weather_report": "As twilight drapes Boston in an embrace of muted hues, the sky stretches across an expanse of brooding clouds. Tonight, a quiet chill settles in, the temperature dipping to a brisk 41 degrees, while a gentle southwest breeze dances through the streets, occasionally swirling into gusts that feel more invigorating than biting. The clouds above promise a scrim of mystery as the city\u2019s lights flicker defiantly against the dusk, casting reflections that shimmer on the damp pavement.\n\nLooking ahead to Friday, a touch of brightness is hinted at, though the sun may choose to peek through only shyly, allowing the day to begin partly sunny. As the hours march on, the warmth will recede, tracing back towards the mid-forties in the afternoon. It is the kind of day that invites layered dressing\u2014perhaps a soft sweater paired with a light jacket, and sturdy shoes that can tread through damp paths. Despite the chill, the city hums with potential; consider a stroll along the waterfront or a visit to a cozy caf\u00e9, where the scent of freshly brewed coffee lingers in the air. There\u2019s something delightfully ordinary yet transformative about the simple act of wandering through the streets of Boston, illuminated by streetlights, where every turn holds a promise of discovery amidst the quiet bustle of the evening.",
+    "color_code": "#4C4F72",
+    "timestamp": "2026-12-03 19:43:11"
 }
