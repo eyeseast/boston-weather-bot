@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-05T07:42:00+00:00",
-            "temperature_f": 46.04,
-            "temperature_c": 7.8,
-            "humidity": 89.000869667825,
-            "wind_speed_mph": 0.0,
-            "wind_direction": 0,
-            "description": "Heavy Rain and Fog/Mist"
+            "timestamp": "2026-12-05T11:30:00+00:00",
+            "temperature_f": 46.4,
+            "temperature_c": 8,
+            "humidity": 100,
+            "wind_speed_mph": 16.589592000000003,
+            "wind_direction": 320,
+            "description": "Fog/Mist"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-12-05T03:00:00-05:00",
-                "endTime": "2026-12-05T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 43,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 91
-                },
-                "windSpeed": "7 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/tsra,90?size=medium",
-                "shortForecast": "Rain",
-                "detailedForecast": "Rain and patchy fog and a slight chance of thunderstorms. Cloudy, with a low around 43. Southeast wind around 7 mph, with gusts as high as 21 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
-            },
-            {
-                "number": 2,
-                "name": "Saturday",
-                "startTime": "2026-12-05T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-05T07:00:00-05:00",
                 "endTime": "2026-12-05T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 63,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 57
+                    "value": 41
                 },
                 "windSpeed": "3 to 10 mph",
                 "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/day/tsra_hi,60/sct?size=medium",
+                "icon": "https://api.weather.gov/icons/land/day/tsra_hi,40/sct?size=medium",
                 "shortForecast": "Rain then Mostly Sunny",
-                "detailedForecast": "A chance of rain and patchy fog before 8am, then rain and patchy fog and a slight chance of thunderstorms between 8am and 11am. Mostly sunny. High near 63, with temperatures falling to around 57 in the afternoon. West wind 3 to 10 mph, with gusts as high as 22 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible."
+                "detailedForecast": "A chance of rain and patchy fog before 8am, then rain and patchy fog and a slight chance of thunderstorms between 8am and 11am. Mostly sunny. High near 63, with temperatures falling to around 57 in the afternoon. West wind 3 to 10 mph, with gusts as high as 22 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-05T18:00:00-05:00",
+                "endTime": "2026-12-06T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 36,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 1
+                },
+                "windSpeed": "10 mph",
+                "windDirection": "N",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 36. North wind around 10 mph, with gusts as high as 24 mph."
             }
         ]
     },
-    "weather_report": "As the early hours of the morning wrap Boston in a soft embrace of rain and fog, the air feels heavy with the promise of more precipitation. An occasional rumble of thunder serves as a gentle reminder of nature\u2019s whims, while the cloud-cloaked sky weaves shadows over the sleeping city streets. The temperature hovers around a cool 43 degrees, a briskness that invites you to wrap yourself in layers. The Southeast wind whispers to those venturing outside, hinting at gusts that playfully tug at your clothing as if teasing you to seek warmth.\n\nYet, as the dawn moves forward, there's a transition waiting to unfold. Morning rain gives way to a blend of sunshine and scattered clouds by midday, while the high tips towards a pleasant 63. However, as the day progresses, expect a dip in warmth, bringing a gentle chill with it. It is a day that calls for a balance in attire: a light sweater layered under a waterproof jacket, paired with sturdy footwear to navigate wet streets. Perhaps, a cozy caf\u00e9 awaits your presence, where you might savor a warm drink while watching the world drip with the remnants of morning rain. The unfolding day beckons you to stroll through the damp trails of a local park, absorbing the earthy scents of the season, or to engage in quiet reflection, observing life as it meanders slowly out of slumber.",
-    "color_code": "#A3B1CC",
-    "timestamp": "2026-12-05 03:12:37"
+    "weather_report": "As dawn nudges the day awake, a slight chill hangs in the air over Boston, blanketing the city in a delicate veil of mist. The morning offers whispers of rain, mingling with patches of fog that dance briefly before the sun reveals its intentions. The forecast carries a promise of warming, but for this moment, the air feels crisp, inviting the reluctant traveler to wrap in layers. \n\nBy late morning, you may find a touch of sunshine piercing through the remnants of fog, illuminating the city with a gentle glow before temperatures slide downwards in the afternoon. It\u2019s a day for a light jacket, perhaps a scarf, something warm to ward off the cool breeze as you navigate the streets or indulge in a solitary moment at a caf\u00e9 with a cup of steaming coffee\u2014perfect for watching the world drift by. A stroll along the Charles might offer solace, the soft splashes of water reflecting the playful sunlight, or perhaps an afternoon visit to a local bookstore, where the smell of aged paper suffuses the air. As twilight approaches, the clouds will gather once again, suggesting an early night, inviting you to embrace the comfort of home with a good book or a heartfelt conversation.",
+    "color_code": "#AEB5B2",
+    "timestamp": "2026-12-05 07:14:02"
 }
