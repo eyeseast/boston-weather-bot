@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-04T19:00:00+00:00",
-            "temperature_f": 51.8,
-            "temperature_c": 11,
-            "humidity": 50.110207765457,
-            "wind_speed_mph": 28.991520000000005,
-            "wind_direction": 90,
+            "timestamp": "2026-12-05T00:05:00+00:00",
+            "temperature_f": 42.8,
+            "temperature_c": 6,
+            "humidity": 70.299266961976,
+            "wind_speed_mph": 0.0,
+            "wind_direction": 0,
             "description": "Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-12-04T14:00:00-05:00",
-                "endTime": "2026-12-04T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 53,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "windSpeed": "9 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-                "shortForecast": "Partly Sunny",
-                "detailedForecast": "Partly sunny. High near 53, with temperatures falling to around 46 in the afternoon. East wind around 9 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-12-04T18:00:00-05:00",
+                "startTime": "2026-12-04T19:00:00-05:00",
                 "endTime": "2026-12-05T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 42,
@@ -53,10 +34,29 @@
                 "icon": "https://api.weather.gov/icons/land/night/ovc/rain_showers,100?size=medium",
                 "shortForecast": "Cloudy then Rain Showers",
                 "detailedForecast": "Rain showers between midnight and 3am, then rain showers and areas of fog. Cloudy. Low around 42, with temperatures rising to around 48 overnight. Southeast wind around 12 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Saturday",
+                "startTime": "2026-12-05T06:00:00-05:00",
+                "endTime": "2026-12-05T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 64,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 78
+                },
+                "windSpeed": "6 to 10 mph",
+                "windDirection": "SW",
+                "icon": "https://api.weather.gov/icons/land/day/rain_showers,80/bkn?size=medium",
+                "shortForecast": "Rain Showers then Mostly Cloudy",
+                "detailedForecast": "Rain showers and areas of fog before 11am. Mostly cloudy, with a high near 64. Southwest wind 6 to 10 mph, with gusts as high as 23 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
             }
         ]
     },
-    "weather_report": "In Boston today, the weather tells a story of a reluctant transition as the afternoon unfolds into evening. The sky, adorned with a blanket of thin clouds, casts a muted light over the city, softening the sharp edges of buildings and creating a tranquil ambiance. The temperature, although initially reaching a brisk 53 degrees, now gently declines, leaving a coolness that prompts a thoughtful choice in attire. A light jacket or sweater would serve well against the easterly winds brushing past at nearly ten miles per hour, a brisk reminder of winter's encroachment.\n\nAs night approaches, the forecast hints at the arrival of rain showers, timing their entry as the clock strikes midnight. Areas of fog will weave through the streets, obscuring the familiar and creating an atmosphere ripe for introspection. With the temperature expected to rise slightly overnight, those venturing out might find a comfortable layer to keep the chill at bay, perhaps a waterproof coat if heading into the drizzle that will soon sweep the city. The evening holds a quiet charm; perhaps a warm drink at a local caf\u00e9 or a leisurely stroll wrapped in the soft glow of streetlights will evoke a sense of serenity, perfect for contemplating the world while savoring the delicate rhythm of raindrops mingling with the sounds of the city.",
-    "color_code": "#A7A8AB",
-    "timestamp": "2026-12-04 15:10:56"
+    "weather_report": "As night envelops Boston, a cloak of rain showers descends, accompanied by pockets of fog that soften the outlines of the city. The chill in the air whispers of a low, hovering around 42 degrees, a brisk reminder that winter's approach is relentless. Clouds blanket the sky, their heavy presence ensuring that any ambitious stars remain behind the curtain, while a gentle southeast wind stirs the dampness into a quiet symphony. With a 100% chance of precipitation, one can expect the allure of fresh rain, a soothing sound as droplets dance upon rooftops, with the possibility of a modest accumulation to greet the dawn.\n\nTomorrow, the forecast anticipates a gradual lift: rain giving way to cloudy skies, a brief respite before transforming into a humid embrace at a high near 64. The day might just carry that uncharacteristic warmth, making it an inviting time for errands or perhaps a leisurely afternoon at an indoor caf\u00e9, where the aroma of freshly brewed coffee mingles with the soft patter of remaining rain. As the winds shift to the southwest, gusting at times to assert their playful nature, dressing in layers will be prudent; a medium weight jacket over a light sweater should provide enough comfort against the cool breeze while allowing room to adapt as the weather warms. For those seeking solace from the elements, finding refuge in the local shops or artsy boutiques will make for a pleasing day, one that gently encourages staying warm and dry while savoring the everyday charm of the city.",
+    "color_code": "#8B9DC3",
+    "timestamp": "2026-12-04 19:28:17"
 }
