@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-05T19:55:00+00:00",
-            "temperature_f": 62.6,
-            "temperature_c": 17,
-            "humidity": 63.400630000924,
-            "wind_speed_mph": 33.17918400000001,
-            "wind_direction": 290,
-            "description": "Clear"
+            "timestamp": "2026-12-06T00:05:00+00:00",
+            "temperature_f": 53.6,
+            "temperature_c": 12,
+            "humidity": 71.472271072727,
+            "wind_speed_mph": 49.688244000000005,
+            "wind_direction": 340,
+            "description": "Partly Cloudy"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-12-05T15:00:00-05:00",
-                "endTime": "2026-12-05T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 62,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 3
-                },
-                "windSpeed": "8 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 62. West wind around 8 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-12-05T18:00:00-05:00",
+                "startTime": "2026-12-05T19:00:00-05:00",
                 "endTime": "2026-12-06T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 36,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 0
                 },
-                "windSpeed": "7 to 10 mph",
+                "windSpeed": "7 to 12 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
                 "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 36. North wind 7 to 10 mph, with gusts as high as 28 mph."
+                "detailedForecast": "Partly cloudy, with a low around 36. North wind 7 to 12 mph, with gusts as high as 28 mph."
+            },
+            {
+                "number": 2,
+                "name": "Sunday",
+                "startTime": "2026-12-06T06:00:00-05:00",
+                "endTime": "2026-12-06T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 46,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 2
+                },
+                "windSpeed": "5 to 9 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+                "shortForecast": "Mostly Cloudy",
+                "detailedForecast": "Mostly cloudy, with a high near 46. East wind 5 to 9 mph."
             }
         ]
     },
-    "weather_report": "This afternoon in Boston brims with a fresh clarity, as sunlight bathes the city in a vibrant embrace, heralding a high near sixty-two degrees. The mild west wind gently stirs, inviting a leisurely pace to the day. As twilight approaches, the night will settle in with a whispering chill, dropping to about thirty-six, with a north wind carrying brisk gusts like soft reminders of winter\u2019s approach. The atmosphere is likely to maintain its crispness, with the clouds drifting apart to reveal a few stars peeking through the evening\u2019s veil.\n\nFor those out and about, the day presents a canvas of possibility. A light sweater paired with a comfortable jacket would be fitting, perfect for welcoming the brisk breeze while remaining cozy against the dropping temperatures. Consider sauntering through one of Boston's many parks, perhaps taking a moment to watch the world around you transition. The late afternoon presents an ideal opportunity for contemplative strolls; intertwined paths provide serene invitations to engage with nature, while vibrant cafes await indoors for those who prefer a moment of warmth with a warm drink in hand. As the sun descends, it offers an enchanting backdrop, one that justly deserves a pause, a picture, or perhaps a reflective thought on this luminous day in early December.",
-    "color_code": "#87CEEB",
-    "timestamp": "2026-12-05 15:09:48"
+    "weather_report": "As the twilight gives way to the quiet embrace of night, Boston huddles beneath a canopy of partly cloudy skies, lightly swept by a chill that hints at winter's advance. The air is brisk, carrying the whispers of a north wind, as if nature itself is urging a thoughtful retreat indoors. Tonight, the temperature will dip towards the cool 36 degrees, a reminder that the layers of cozy attire are not merely optional but rather essential to fend off the creeping cold.\n\nLooking ahead, Sunday will unfurl a mostly cloudy demeanor, with hints of warmth teasing our senses as the high stretches toward 46. The subtle breezes from the east will accompany this mellow invitation to venture beyond the confines of home, where the city awaits with sidewalks glistening under stray patches of light. It\u2019s a fine opportunity to wrap yourself in a comfortable scarf and perhaps indulge in a leisurely stroll, or to visit a quaint caf\u00e9 with seasonal offerings, the warmth of a hot beverage warming more than just your hands. In the backdrop, the very air itself hums with possibilities, offering a chance to find solace in the simple joys of life as the city transitions from day to night, inviting all to wander and wonder under the celestial dance above.",
+    "color_code": "#4B6EAF",
+    "timestamp": "2026-12-05 19:30:12"
 }
