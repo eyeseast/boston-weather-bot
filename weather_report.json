@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-06T19:50:00+00:00",
-            "temperature_f": 42.8,
-            "temperature_c": 6,
-            "humidity": 65.401134444271,
-            "wind_speed_mph": 20.696724000000003,
-            "wind_direction": 100,
+            "timestamp": "2026-12-06T23:55:00+00:00",
+            "temperature_f": 41.0,
+            "temperature_c": 5,
+            "humidity": 70.097333034191,
+            "wind_speed_mph": 0.0,
+            "wind_direction": 0,
             "description": "Cloudy"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-12-06T15:00:00-05:00",
-                "endTime": "2026-12-06T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 45,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "windSpeed": "7 mph",
-                "windDirection": "E",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a high near 45. East wind around 7 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-12-06T18:00:00-05:00",
+                "startTime": "2026-12-06T19:00:00-05:00",
                 "endTime": "2026-12-07T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 41,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 99
+                    "value": 98
                 },
                 "windSpeed": "5 to 15 mph",
                 "windDirection": "SE",
                 "icon": "https://api.weather.gov/icons/land/night/rain,20/rain,100?size=medium",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain between 11pm and 1am, then rain and patchy fog. Cloudy. Low around 41, with temperatures rising to around 52 overnight. Southeast wind 5 to 15 mph, with gusts as high as 31 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Monday",
+                "startTime": "2026-12-07T06:00:00-05:00",
+                "endTime": "2026-12-07T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 68,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 98
+                },
+                "windSpeed": "13 to 18 mph",
+                "windDirection": "SW",
+                "icon": "https://api.weather.gov/icons/land/day/rain,100/rain,50?size=medium",
                 "shortForecast": "Light Rain",
-                "detailedForecast": "Rain after 9pm. Cloudy. Low around 41, with temperatures rising to around 53 overnight. Southeast wind 5 to 15 mph, with gusts as high as 29 mph. Chance of precipitation is 100%. New rainfall amounts between a tenth and quarter of an inch possible."
+                "detailedForecast": "Rain and patchy fog. Mostly cloudy. High near 68, with temperatures falling to around 52 in the afternoon. Southwest wind 13 to 18 mph, with gusts as high as 41 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
             }
         ]
     },
-    "weather_report": "In Boston today, a thick quilt of clouds blankets the landscape, wrapping the city in a gray embrace. As the afternoon meanders onward, the temperature hovers around a brisk 45, with a gentle east wind whispering through the streets. The atmosphere carries a palpable sense of anticipation, as raindrops prepare to mark their territory after nightfall. With the promise of rain elevating temperatures to a mild 53, the evening is sure to shift from the chill of the day into a warmer, more humid embrace. The likelihood of precipitation rests at a solid 100%, an invitation to welcome the rhythm of the rain. \n\nFor those out and about this afternoon, warmth is paramount. A cozy sweater paired with a light jacket and perhaps a sturdy umbrella would serve one well, as the weather teeters on the edge of intimacy and coldness. As the skies darken and the rain sets in, indoor pursuits may offer a haven from the damp. Consider a stroll through a local museum, where art whispers tales that transcend the gloom outside, or perhaps a quiet caf\u00e9, where the rich aroma of coffee mingles with the sound of soft conversation. The day unfolds gently but insistently, a reminder to savor the simple moments, whether it be raindrops tracing paths down the windowpane or the soft rustle of leaves in the wind.",
-    "color_code": "#A9A9A9",
-    "timestamp": "2026-12-06 15:10:18"
+    "weather_report": "As twilight envelops Boston, the atmosphere thickens with moisture, casting a gentle veil over the city. Beneath the gathering clouds, the air is cool, promising rain that will dance upon the rooftops before long. The streets might soon shimmer with the sheen of a fresh downpour, and patches of fog will swirl softly around street lamps, creating a serene yet somber landscape. One may want to bundle up in layers; perhaps a lightweight rain jacket over a cozy sweater would be prudent against the chill that lingers in the air. A sturdy pair of shoes would be wise, given the likelihood of puddles, and even an umbrella could be a companion on this damp evening.\n\nTomorrow, the rain will persist, swaddling the city in a contemplative grayness. While the temperatures will tilt towards mildness, the lingering fog and increasing winds may add an edge to the day, casting a moody spell over daily activities. Instead of daring adventures, consider a quieter pursuit. Perhaps spending time in a local caf\u00e9, relishing the warmth while watching the world slip by, or visiting a cozy bookstore to lose oneself in the written word. These seemingly mundane acts can transform into comforting rituals on a day such as this, when the city feels cloaked in an intimate embrace, inviting you to linger a little longer indoors.",
+    "color_code": "#8A8A8A",
+    "timestamp": "2026-12-06 19:30:13"
 }
