@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-08T07:15:00+00:00",
-            "temperature_f": 37.4,
-            "temperature_c": 3,
-            "humidity": 47.826470989742,
-            "wind_speed_mph": 28.991520000000005,
-            "wind_direction": 260,
+            "timestamp": "2026-12-08T11:35:00+00:00",
+            "temperature_f": 35.6,
+            "temperature_c": 2,
+            "humidity": 59.805954669926,
+            "wind_speed_mph": 16.589592000000003,
+            "wind_direction": 240,
             "description": "Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-12-08T03:00:00-05:00",
-                "endTime": "2026-12-08T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 34,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "windSpeed": "8 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
-                "shortForecast": "Clear",
-                "detailedForecast": "Clear, with a low around 34. West wind around 8 mph."
-            },
-            {
-                "number": 2,
-                "name": "Tuesday",
-                "startTime": "2026-12-08T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-08T07:00:00-05:00",
                 "endTime": "2026-12-08T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 47,
@@ -53,10 +34,29 @@
                 "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
                 "shortForecast": "Sunny",
                 "detailedForecast": "Sunny, with a high near 47. West wind 7 to 12 mph, with gusts as high as 22 mph."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-08T18:00:00-05:00",
+                "endTime": "2026-12-09T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 33,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 0
+                },
+                "windSpeed": "7 mph",
+                "windDirection": "SW",
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 33. Southwest wind around 7 mph."
             }
         ]
     },
-    "weather_report": "As night surrenders to dawn, Boston finds itself enveloped in a tranquil stillness. The clear skies hint at a crispness hanging in the air, with temperatures dipping to a cool 34 degrees, inviting only the bravest of souls for a late-night stroll. The gentle west winds whisper through the streets, offering a sharp but invigorating embrace. As the sun rises, the city will awaken to a splendidly sunny Tuesday, with the mercury climbing to a fortifying 47 degrees. These winds, dancing between 7 and 12 mph, may occasionally gust, reminding pedestrians and cyclists alike of the vitality that this clear day brings.\n\nAs the daylight unfolds, it shall beckon you outdoors, perhaps for a casual walk along the Charles River or an exploration through the historic streets of Beacon Hill. Bundle yourself in layers-a cozy sweater beneath a sturdy jacket will serve you well against the briskness. Comfortable shoes will be your best companion as you take in the sights, a hot cup of coffee or spiced cider in hand to counter the chill. With such a beautiful day ahead, let the lingering warmth of fall's final breaths inspire you to savor every moment in this vibrant city of Boston.",
-    "color_code": "#A3C1D4",
-    "timestamp": "2026-12-08 03:14:29"
+    "weather_report": "A gentle dawn breaks over Boston this chilly morning, embracing the city in a crisp clarity that promises a refreshing day ahead. With temperatures rising toward a modest 47 degrees under a bright sun, the west wind whispers softly through the streets, a mere 7 to 12 miles per hour, occasionally gathering strength with gusts that call for a light jacket or perhaps a sturdy sweater. Tonight, as the sun dips and the sky transforms to a palette of dusky hues, expect the temperature to retreat to around 33, inviting a more intimate gathering of warmth beneath cozy layers.\n\nWhile the morning air may feel sharp against your skin, it beckons for outdoor endeavors that blend the mundane with the delightful\u2014a brisk walk along the Charles River perhaps, or a quiet moment in one of Boston's parks, where nature's hushed whispers can be savored. The brightness of the day speaks to the soul, an invitation to explore the cobblestone streets and the charm of historic neighborhoods, potently unburdened by fog or haze. Stay bundled and comfortable, perhaps accessorizing with a soft scarf to ward off the chill as you embark on your modest adventures in this lovely, vibrant city.",
+    "color_code": "#A0C8E8",
+    "timestamp": "2026-12-08 07:15:23"
 }
