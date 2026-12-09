@@ -7,33 +7,33 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-09T14:50:00+00:00",
-            "temperature_f": 42.8,
-            "temperature_c": 6,
-            "humidity": 52.471166918911,
-            "wind_speed_mph": 37.286316,
-            "wind_direction": 250,
-            "description": "Cloudy"
+            "timestamp": "2026-12-09T19:00:00+00:00",
+            "temperature_f": 50.0,
+            "temperature_c": 10,
+            "humidity": 43.051570256137,
+            "wind_speed_mph": null,
+            "wind_direction": null,
+            "description": "Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Today",
-                "startTime": "2026-12-09T11:00:00-05:00",
+                "name": "This Afternoon",
+                "startTime": "2026-12-09T15:00:00-05:00",
                 "endTime": "2026-12-09T18:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 50,
+                "temperature": 49,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "5 to 10 mph",
+                "windSpeed": "3 to 7 mph",
                 "windDirection": "W",
                 "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny. High near 50, with temperatures falling to around 44 in the afternoon. West wind 5 to 10 mph, with gusts as high as 21 mph."
+                "detailedForecast": "Sunny, with a high near 49. West wind 3 to 7 mph."
             },
             {
                 "number": 2,
@@ -41,22 +41,22 @@
                 "startTime": "2026-12-09T18:00:00-05:00",
                 "endTime": "2026-12-10T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 29,
+                "temperature": 30,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "1 to 5 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 29. West wind 1 to 5 mph."
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 30. West wind around 3 mph."
             }
         ]
     },
-    "weather_report": "In Boston today, the sun casts a golden glow over the landscape, illuminating the crisp autumn air that whispers through the streets. As the day unfolds, temperatures will initially dance around a pleasant 50 degrees, gradually retreating to a more bracing 44 by the afternoon. A gentle west wind lifts leaves from sidewalks and stirs the remnants of the season, with gusts occasionally reminding us of winter's impending embrace. This transition offers a clear and serene atmosphere, free of haze, allowing the skyline to stand boldly against the azure backdrop.\n\nAs dusk approaches, the charm of the evening invites one to linger a moment longer outdoors before the chill settles in; the sky will transition into a cool, muted canvas with a low to rest at 29 degrees. Dressing for such a day calls for layers: perhaps a light sweater beneath a woolen coat, complemented by a scarf to fend off the evening's bite. With the conditions so splendid, a stroll along the Charles River might be particularly rewarding, or perhaps a quiet moment in a nearby caf\u00e9 indulging in a steaming beverage while watching the world pass by. Let the tranquil beauty of the day be savored, as Boston quietly revels in this delightful interlude.",
-    "color_code": "#C9D6E6",
-    "timestamp": "2026-12-09 11:13:42"
+    "weather_report": "As Boston basks beneath a clear December afternoon, the sun casts a gentle glow across the horizon, illuminating the city with a refreshing vitality. The temperature holds steady, inviting passersby to enjoy the crisp air infused with the scent of pine from the surrounding woods. With a light breeze whispering through the streets, the atmosphere feels pleasantly invigorating, perfect for a leisurely stroll or a moment spent sipping coffee at an outdoor caf\u00e9.\n\nAs evening approaches, the sky will begin to shift, adorned with scattered clouds that add a soft texture to the fading light. Although the chill will settle in as night falls, it promises a cozy indoor ambiance, ideal for curling up with a good book or enjoying a hearty meal by candlelight. Dressing in layers will ensure comfort, allowing one to embrace both the warmth of sunlight and the cooler evening air. Tonight, the russets and deep blues of the sky will enchant those who take a moment to look up, a gentle reminder of the cozy, contemplative beauty of winter evenings in Boston.",
+    "color_code": "#D5CFCF",
+    "timestamp": "2026-12-09 15:11:40"
 }
