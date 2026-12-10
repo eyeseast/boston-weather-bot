@@ -7,10 +7,10 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-10T14:53:00+00:00",
-            "temperature_f": 39.02,
-            "temperature_c": 3.9,
-            "humidity": 69.873019738904,
+            "timestamp": "2026-12-10T19:35:00+00:00",
+            "temperature_f": 48.2,
+            "temperature_c": 9,
+            "humidity": null,
             "wind_speed_mph": 0.0,
             "wind_direction": 0,
             "description": "Clear"
@@ -18,8 +18,8 @@
         "forecast": [
             {
                 "number": 1,
-                "name": "Today",
-                "startTime": "2026-12-10T11:00:00-05:00",
+                "name": "This Afternoon",
+                "startTime": "2026-12-10T15:00:00-05:00",
                 "endTime": "2026-12-10T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 48,
@@ -29,11 +29,11 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 1
                 },
-                "windSpeed": "1 to 5 mph",
+                "windSpeed": "3 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
                 "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny, with a high near 48. Northeast wind 1 to 5 mph."
+                "detailedForecast": "Mostly sunny, with a high near 48. Northeast wind around 3 mph."
             },
             {
                 "number": 2,
@@ -41,22 +41,22 @@
                 "startTime": "2026-12-10T18:00:00-05:00",
                 "endTime": "2026-12-11T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 34,
+                "temperature": 33,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 3
+                    "value": 7
                 },
-                "windSpeed": "7 mph",
+                "windSpeed": "2 to 6 mph",
                 "windDirection": "N",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
                 "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 34. North wind around 7 mph."
+                "detailedForecast": "Mostly cloudy, with a low around 33. North wind 2 to 6 mph."
             }
         ]
     },
-    "weather_report": "As the morning unfolds over Boston, a gentle embrace of clarity nests within the air. The sky stretches in shades of soft azure, with wisps of clouds that drift lazily overhead, hinting at a day that promises a delightful brightness. With temperatures nearing a mild 48 degrees, the forecast holds the promise of a pleasant outing, while a light northeast wind carries whispers of the coming chill. \n\nAs evening approaches, the clouds are expected to gather, ushering in the night with a cool breath around 34 degrees. This shifting atmosphere calls for layers\u2014perhaps a cozy sweater beneath a sleek coat, and comfortable shoes for wandering the urban scape. For those inclined to bask in the outdoors, there\u2019s a subtle invitation to stroll along the Charles River or explore the historic streets adorned with the gentle hues of a late fall. As time dances toward midday, the exploration of a local caf\u00e9 or a leisurely visit to a nearby gallery would serve as a fitting complement to the day's pleasant complexion.",
-    "color_code": "#A0C4E0",
-    "timestamp": "2026-12-10 11:12:25"
+    "weather_report": "In the heart of Boston this afternoon, a gentle sun graces the day, casting a cool, crisp light over the city. With temperatures teetering around a modest 48 degrees, the air carries the kind of clarity that invites wandering. A light northeast breeze stirs, barely more than a whisper, as if coaxing you to step outside and embrace the day. While the horizon is adorned with a canvas of dispersed clouds, the overall ambiance remains bright, hinting at a softness in the atmosphere that veers away from the dreariness of gloom. \n\nAs night approaches, expect a shift to mostly cloudy skies, retreating into a comfortable chill that drapes around the city, with temperatures dipping to about 33 degrees. For those donning their outer layers, a light jacket should suffice, while a scarf might serve as a snug embrace against the evening's cool bite. The charms of the city beckon, from a leisurely stroll along the Charles River to a quiet visit to a local caf\u00e9, where one can bask in warmth over a cup of coffee or tea, absorbing the gentle hum of evening life. Today encapsulates a peaceful interlude, perfect for savoring the simplicity of the moment.",
+    "color_code": "#A1C6D8",
+    "timestamp": "2026-12-10 15:11:16"
 }
