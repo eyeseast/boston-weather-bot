@@ -7,10 +7,10 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-10T03:30:00+00:00",
-            "temperature_f": 26.6,
-            "temperature_c": -3,
-            "humidity": 92.806460468027,
+            "timestamp": "2026-12-10T11:00:00+00:00",
+            "temperature_f": 24.8,
+            "temperature_c": -4,
+            "humidity": 100,
             "wind_speed_mph": 0.0,
             "wind_direction": 0,
             "description": "Clear"
@@ -18,45 +18,45 @@
         "forecast": [
             {
                 "number": 1,
-                "name": "Tonight",
-                "startTime": "2026-12-09T23:00:00-05:00",
-                "endTime": "2026-12-10T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 30,
+                "name": "Today",
+                "startTime": "2026-12-10T07:00:00-05:00",
+                "endTime": "2026-12-10T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 48,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 0
+                    "value": 1
                 },
-                "windSpeed": "2 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 30. West wind around 2 mph."
+                "windSpeed": "1 to 5 mph",
+                "windDirection": "NE",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny, with a high near 48. Northeast wind 1 to 5 mph."
             },
             {
                 "number": 2,
-                "name": "Thursday",
-                "startTime": "2026-12-10T06:00:00-05:00",
-                "endTime": "2026-12-10T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 47,
+                "name": "Tonight",
+                "startTime": "2026-12-10T18:00:00-05:00",
+                "endTime": "2026-12-11T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 34,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 2
+                    "value": 3
                 },
-                "windSpeed": "0 to 3 mph",
-                "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-                "shortForecast": "Partly Sunny",
-                "detailedForecast": "Partly sunny, with a high near 47. Northeast wind 0 to 3 mph."
+                "windSpeed": "7 mph",
+                "windDirection": "N",
+                "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
+                "shortForecast": "Mostly Cloudy",
+                "detailedForecast": "Mostly cloudy, with a low around 34. North wind around 7 mph."
             }
         ]
     },
-    "weather_report": "As night drapes its velvety layers over Boston, the city rests under a canvas of partly cloudy skies and shimmering lights. The air is brisk, carrying a whisper of winter's chill, with temperatures dipping to around 30 degrees. A soft west wind stirs, almost imperceptibly, creating a tranquil atmosphere that invites quiet reflection. Tomorrow greets us with a promise of partial sunshine peeking through the clouds, with the day's high reaching a modest 47. The briskness of the northeast winds will add a crisp bite, crafting a day that feels refreshingly invigorating, albeit requiring layers for warmth.\n\nWhile tonight's ambiance evokes a sense of calm and solitude, the morrow beckons for leisurely strolls along the Charles or a visit to a local caf\u00e9, where the warmth of a finely brewed coffee can meld seamlessly with the company of friends or the pages of a well-loved book. As daylight unfolds, it's best to dress warmly in layers, perhaps donning a cozy sweater and a sturdy jacket, with a scarf to buffer against the nipping air. Soft mittens and a wool hat will add an extra touch of comfort. Whether wandering the streets or sitting snugly indoors, Boston, in its quiet winter beauty, offers a delightful respite from the hurried pace of life.",
-    "color_code": "#A7C9D7",
-    "timestamp": "2026-12-09 23:15:16"
+    "weather_report": "In Boston this morning, a gentle hush envelops the city as the sun rises, casting a golden glow over the horizon. The atmosphere is mostly clear, with only a smattering of clouds adorning the sky, hinting at a day that promises some warmth amidst the brisk chill. Current temperatures hover just above the comfort zone, suggesting a high near 48 later in the day, with a welcoming whisper of a northeast breeze that invites you to step outside but reminds you to bundle up a bit. As the sun climbs higher, it will grace the city streets with its soft light, perfect for a leisurely stroll along the Charles River or perhaps a visit to a cozy caf\u00e9, where you might savor a warm beverage while watching the world unfold.\n\nAs evening approaches, the heavens will shift from their vibrant hues to a more muted palette, veiling the city in mostly cloudy tones with temperatures dipping to a cool 34. Wind may pick up slightly, urging you to nestle deeper into your layers, perhaps favoring a well-loved scarf or a woolen hat to fend off the evening chill. This day invites a blend of activity and rest; while the morning is ripe for exploration, the night holds the promise of cozy gatherings indoors or a quiet read by the fire. Today is a canvas of subtle warmth, and clothed in the right attire, one must embrace its gentle charm.",
+    "color_code": "#A3BEB0",
+    "timestamp": "2026-12-10 07:18:48"
 }
