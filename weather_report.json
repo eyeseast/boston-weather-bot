@@ -18,45 +18,45 @@
         "forecast": [
             {
                 "number": 1,
-                "name": "Tonight",
-                "startTime": "2026-12-10T22:00:00-05:00",
-                "endTime": "2026-12-11T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 33,
+                "name": "Today",
+                "startTime": "2026-12-11T07:00:00-05:00",
+                "endTime": "2026-12-11T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 44,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 7
+                    "value": 15
                 },
-                "windSpeed": "6 mph",
-                "windDirection": "N",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 33. North wind around 6 mph."
+                "windSpeed": "8 mph",
+                "windDirection": "NW",
+                "icon": "https://api.weather.gov/icons/land/day/bkn/rain,20?size=medium",
+                "shortForecast": "Mostly Cloudy then Slight Chance Light Rain",
+                "detailedForecast": "A slight chance of rain between noon and 1pm. Mostly cloudy, with a high near 44. Northwest wind around 8 mph. Chance of precipitation is 20%."
             },
             {
                 "number": 2,
-                "name": "Friday",
-                "startTime": "2026-12-11T06:00:00-05:00",
-                "endTime": "2026-12-11T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 45,
+                "name": "Tonight",
+                "startTime": "2026-12-11T18:00:00-05:00",
+                "endTime": "2026-12-12T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 32,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 18
+                    "value": 5
                 },
-                "windSpeed": "3 to 8 mph",
+                "windSpeed": "7 mph",
                 "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/rain,20?size=medium",
-                "shortForecast": "Slight Chance Light Rain",
-                "detailedForecast": "A slight chance of rain between 10am and 1pm. Mostly cloudy, with a high near 45. Northwest wind 3 to 8 mph. Chance of precipitation is 20%."
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 32. Northwest wind around 7 mph."
             }
         ]
     },
-    "weather_report": "As the night settles over Boston, a veil of clouds drapes itself across the city, swallowing the warmth of this early December evening. The temperatures dip toward the low 30s, cloaked in the gentle whisper of a north wind. There\u2019s a crispness in the air\u2014a reminder that winter is making its presence known, though the stars are muted tonight, hidden behind the overcast sky. \n\nTomorrow dawns with a promise of rain, albeit a light and hesitant one, as the day unfolds under a thick layer of clouds. The chill persists, holding the high temperature close to a modest 45 degrees. This may not be a day for grand outings, but rather a moment to embrace the quieter pleasures\u2014perhaps sipping a warm beverage at a local caf\u00e9, where the rich aromas of coffee blend with the intimate hum of conversation. Dressing in layers would be wise: a cozy jacket paired with a soft scarf could provide the comfort needed against the cool air. A stroll through the city\u2019s quieter streets might reveal the beauty of winter's early hues, perhaps accompanied by the distant sounds of footsteps crunching over fallen leaves. \n\nAs you venture out, take a moment to appreciate this stillness before the impending rain, as Boston prepares for another day wrapped in its own muted elegance.",
-    "color_code": "#6B7F99",
-    "timestamp": "2026-12-10 23:14:51"
+    "weather_report": "In the heart of Boston this morning, a somber blanket of clouds cloaks the city, lending an air of introspection to the day ahead. The temperature lingers in the low forty degrees, whispering a reminder of the season\u2019s chill. Though the forecast hints at a mere 20% chance of rain, a brief interlude around noon may bring a flicker of moisture, causing those who venture outdoors to keep an eye to the sky. In the gentle northwesterly wind, you may find solace beyond the chill\u2014an invitation to explore the nuances of the city\u2019s quieter corners, perhaps taking a brisk walk through the Public Garden or grabbing a warming coffee from a neighborhood caf\u00e9.\n\nAs the afternoon unfolds, the clouds may shift slightly, adding a touch of mystique to the city's skyline. Tonight, the skies promise to clear somewhat, welcoming a crisp evening with temperatures dipping to around freezing. One might layer up in soft wool sweaters and a comfortable coat, ensuring warmth without sacrificing style. A muted evening stroll along the Charles River could offer a peaceful respite, the waters reflecting the soft glow of city lights, serving as a gentle reminder of life\u2019s simple pleasures in this vibrant urban tapestry.",
+    "color_code": "#A2B2D6",
+    "timestamp": "2026-12-11 07:17:47"
 }
