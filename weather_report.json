@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-12T07:45:00+00:00",
-            "temperature_f": 28.4,
-            "temperature_c": -2,
-            "humidity": 92.863965557739,
-            "wind_speed_mph": 0.0,
-            "wind_direction": 0,
-            "description": "Mostly Clear"
+            "timestamp": "2026-12-12T11:10:00+00:00",
+            "temperature_f": 26.6,
+            "temperature_c": -3,
+            "humidity": 92.806460468027,
+            "wind_speed_mph": 12.401928,
+            "wind_direction": 170,
+            "description": "Partly Cloudy"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-12-12T03:00:00-05:00",
-                "endTime": "2026-12-12T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 33,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 1
-                },
-                "windSpeed": "7 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 33. Northwest wind around 7 mph."
-            },
-            {
-                "number": 2,
-                "name": "Saturday",
-                "startTime": "2026-12-12T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-12T07:00:00-05:00",
                 "endTime": "2026-12-12T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 46,
@@ -53,10 +34,29 @@
                 "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
                 "shortForecast": "Sunny",
                 "detailedForecast": "Sunny, with a high near 46. Northwest wind 6 to 10 mph."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-12T18:00:00-05:00",
+                "endTime": "2026-12-13T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 29,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 1
+                },
+                "windSpeed": "2 to 6 mph",
+                "windDirection": "W",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": "Mostly clear, with a low around 29. West wind 2 to 6 mph."
             }
         ]
     },
-    "weather_report": "As dawn breaks over Boston, a gentle clarity emerges alongside the crispness of the evening air, striking an invigorating balance that defines this serene December morning. The stars fade, yielding their reign to a promising sun that will soon grace the city with warmth\u2014though, for now, the chill hangs in the atmosphere, a reminder that winter is at hand. The temperature lingers around a brisk 33 degrees, and a soft northwest breeze whispers through the trees, inviting thoughts of layered garments and cozy scarves.\n\nAs daylight unfolds, you can expect the sun to take the stage, lifting the spirits and burgeoning hopes for an uplifting Saturday. With temperatures nudging upwards to a comfortable 46 degrees, the day promises vibrant sunshine dancing over the landscape, illuminating the delicate architecture and bustling streets of this historic city. Such lovely weather offers a delightful invitation for a stroll along the Charles River, where the shimmering water reflects the clear blue skies, or perhaps a leisurely exploration of the local cafes, where the aroma of freshly brewed coffee mingles with the hum of conversation.\n\nIn such inviting conditions, fashion your attire with comfort in mind: a warm yet breathable coat, perhaps a knit hat to guard against the chill, and sturdy boots for your adventures on the cobblestone streets. As you navigate the day, may you find pleasure in the mundane pleasures of life\u2014a visit to a nearby bookstore, a moment spent people-watching from a park bench, or discovering the subtle charm of a tucked-away artisan shop. It\u2019s a day to embrace the outdoors, revel in the simplicity of existence, and take a moment for yourself amidst the rhythmic pulse of the city.",
-    "color_code": "#A8C0E3",
-    "timestamp": "2026-12-12 03:15:07"
+    "weather_report": "As dawn breaks over Boston, a serene clarity envelops the city, inviting a slow breath of fresh, crisp air. The forecast hints at a sunny day ahead, with temperatures nudging toward the chill of 46 degrees while gentle northwest winds stir softly at 6 to 10 mph. Tonight, the skies are expected to remain mostly clear, descending to a cozy 29 degrees, the kind of evening perfect for wrapping oneself in layers and savoring the coolness beneath a blanket of stars. \n\nIn such inviting conditions, a leisurely stroll through the Boston Common could be a delightful choice, gathering warmth in a well-worn coat complemented by a scarf against the early winter bite. Alternatively, one might find pleasure in the simple act of sipping coffee in a quaint caf\u00e9, watching the world awake as sunlight bathes the streets in a golden glow. Today calls for moments of quiet reflection, perhaps a visit to a local bookstore or a gallery, indulging in the rich culture this city offers.",
+    "color_code": "#A7C1D4",
+    "timestamp": "2026-12-12 07:16:30"
 }
