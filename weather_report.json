@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-12T19:55:00+00:00",
-            "temperature_f": 46.4,
-            "temperature_c": 8,
-            "humidity": 42.460616987089,
-            "wind_speed_mph": 28.991520000000005,
-            "wind_direction": 320,
-            "description": "Partly Cloudy"
+            "timestamp": "2026-12-13T00:00:00+00:00",
+            "temperature_f": 30.2,
+            "temperature_c": -1,
+            "humidity": 80.082632632858,
+            "wind_speed_mph": 0.0,
+            "wind_direction": 0,
+            "description": "Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-12-12T15:00:00-05:00",
-                "endTime": "2026-12-12T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 46,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "windSpeed": "8 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 46. West wind around 8 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-12-12T18:00:00-05:00",
+                "startTime": "2026-12-12T19:00:00-05:00",
                 "endTime": "2026-12-13T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 29,
@@ -48,15 +29,34 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 1
                 },
-                "windSpeed": "2 to 6 mph",
+                "windSpeed": "5 mph",
                 "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 29. West wind 2 to 6 mph."
+                "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
+                "shortForecast": "Partly Cloudy",
+                "detailedForecast": "Partly cloudy, with a low around 29. West wind around 5 mph."
+            },
+            {
+                "number": 2,
+                "name": "Sunday",
+                "startTime": "2026-12-13T06:00:00-05:00",
+                "endTime": "2026-12-13T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 49,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 1
+                },
+                "windSpeed": "2 to 8 mph",
+                "windDirection": "S",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny, with a high near 49. South wind 2 to 8 mph."
             }
         ]
     },
-    "weather_report": "In Boston this afternoon, the sky is awash with the kind of brilliance that suggests a world awakening from the embrace of winter\u2019s coolness. The sun, hanging low and golden, casts its gentle warmth on the streets, inviting those who dwell in the bustling city to step outside and revel in its presence. With a temperature nearing 46 degrees, it\u2019s an ideal moment to don a light jacket over a cozy sweater\u2014comfortable enough to stroll about, yet warm against the playful nudges of the west wind, which whispers quietly at around 8 mph.\n\nAs evening approaches, the horizon promises to hold onto that clarity, drifting towards a clearer night with temperatures dipping to about 29 degrees. This calm can be best enjoyed with a warm drink in hand, perhaps wandering to a local caf\u00e9 where the air is filled with the rich aroma of coffee, or perhaps meandering through a nearby park to catch a glimpse of the day\u2019s last light. Boston offers a canvas of possibilities on this glorious day; the crispness is a reminder of the season, yet the sun\u2019s persistent gleam beckons gentle adventures. An afternoon walk, a book under the shade, or conversations shared with friends\u2014each moment is a delightful tribute to the pleasantness that envelops the city.",
-    "color_code": "#D1E4F8",
-    "timestamp": "2026-12-12 15:11:11"
+    "weather_report": "As the night deepens over Boston, a gentle veil of tranquility settles in, marked by a canvas of parting clouds that allow the cool air to whisper through. The temperature dips, inviting those who venture outside to wrap themselves in warmth, perhaps donning a cozy sweater or a thick jacket to stave off the bite of the crisp evening air. The westward breeze flows softly, a mere 5 mph, lending a delicate touch to the surroundings that are otherwise tranquil and still.\n\nThe promise of dawn brings a brighter outlook, with the morning forecast hinting at a more inviting embrace of sunshine, heralding a high near 49. The mild south winds will offer a pleasant caress, encouraging leisurely strolls along the riverbanks or perhaps a quiet moment in a favorite park as the sun casts its golden glow. While fog may not linger in the air, the day strikes a balance of clarity and warmth, perfect for simple joys\u2014whether it's enjoying a leisurely cup of coffee outdoors or losing oneself among the pages of a good book under the sun's gentle rays. The charm of such an afternoon calls for relaxed attire, layered but breathable, as one prepares to savor the beauty of a December day in the city, where moments are best spent in the comfort of simplicity.",
+    "color_code": "#5B5B5B",
+    "timestamp": "2026-12-12 19:35:40"
 }
