@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-14T07:45:00+00:00",
-            "temperature_f": 42.8,
-            "temperature_c": 6,
-            "humidity": 100,
-            "wind_speed_mph": 16.589592000000003,
-            "wind_direction": 170,
-            "description": "Fog/Mist"
+            "timestamp": "2026-12-14T11:36:00+00:00",
+            "temperature_f": null,
+            "temperature_c": null,
+            "humidity": null,
+            "wind_speed_mph": 0.0,
+            "wind_direction": 0,
+            "description": "Fog"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-12-14T03:00:00-05:00",
-                "endTime": "2026-12-14T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 40,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 1
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 40. South wind around 6 mph."
-            },
-            {
-                "number": 2,
-                "name": "Monday",
-                "startTime": "2026-12-14T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-14T07:00:00-05:00",
                 "endTime": "2026-12-14T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 63,
@@ -48,15 +29,34 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 40
                 },
-                "windSpeed": "6 to 15 mph",
+                "windSpeed": "7 to 15 mph",
                 "windDirection": "S",
                 "icon": "https://api.weather.gov/icons/land/day/ovc/rain,40?size=medium",
                 "shortForecast": "Cloudy then Chance Light Rain",
-                "detailedForecast": "A chance of rain after 3pm. Cloudy, with a high near 63. South wind 6 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
+                "detailedForecast": "A chance of rain after 3pm. Cloudy, with a high near 63. South wind 7 to 15 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-14T18:00:00-05:00",
+                "endTime": "2026-12-15T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 56,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 98
+                },
+                "windSpeed": "16 to 26 mph",
+                "windDirection": "S",
+                "icon": "https://api.weather.gov/icons/land/night/rain,100?size=medium",
+                "shortForecast": "Light Rain",
+                "detailedForecast": "Rain likely before 8pm, then rain and patchy fog. Cloudy, with a low around 56. South wind 16 to 26 mph, with gusts as high as 51 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
             }
         ]
     },
-    "weather_report": "As night settles quietly over Boston, a shroud of clouds envelops the city, creating a subdued atmosphere that resonates with a tranquil beauty. The air, cool with a hint of just-fallen autumn, hovers around a brisk 40 degrees, inviting a gentle south wind to weave through the streets. It\u2019s a time for reflection under this dim canopy, a moment to gather warmth within familiar corners of coffee shops or perhaps indulge in the quiet pages of a good book.\n\nLooking ahead to the day's forecast, there is the anticipation of rain by afternoon, a gentle reminder of nature\u2019s unpredictability. The sky will remain predominantly cloudy, bringing with it the promise of a high around 63 degrees. The breeze may pick up, stirring the leaves and sending a gentle shiver through anyone brave enough to venture outdoors. Layering becomes essential; a light sweater or jacket will complement your choice of attire, as the lingering coolness will accompany the more temperate afternoon. \n\nAs the day unfolds, consider indulging in the comforting embrace of indoor activities: perhaps exploring the art-filled halls of a local museum, or savoring a slow morning while sharing stories with a friend over steaming cups of tea. The unpredictable dance of the clouds may direct gatherings to the cozy hearth of nearby caf\u00e9s, creating a canvas for conversation and creativity. Whatever your choices, the day invites a sense of calm amidst the promise of renewal concealed in those heavy clouds.",
-    "color_code": "#6C757D",
-    "timestamp": "2026-12-14 03:18:33"
+    "weather_report": "As dawn breaks over Boston, the sky presents a muted canvas, cloaked in gray, hinting at the moisture that will soon descend. The air is heavy with the promise of rain, and the charm of the city lies in its soft, melancholic tones. Today will see a high temperature flirting around 63 degrees, with brisk southern winds pushing through, stirring the leaves and heralding the coming change. In the late afternoon, the skies will open with a gentle, steady drizzle, wrapping the landscape in a shroud of fog, softening the outlines of the familiar and the mundane. \n\nAs evening approaches, expect the rain to persist along with the patchy fog, creating an atmosphere that encourages cozy reflection. When venturing out today, dress in layers; a light waterproof jacket and comfortable shoes will serve you well against the dampness. This day calls for quiet moments indoors\u2014perhaps a stroll through a favorite gallery, or indulging in the warmth of a local caf\u00e9 where the scent of coffee mingles with the sound of gentle conversation. It\u2019s a day to embrace simplicity, as the rain brings a soothing rhythm to the heart of the city.",
+    "color_code": "#B0C4DE",
+    "timestamp": "2026-12-14 07:19:03"
 }
