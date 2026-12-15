@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-15T07:50:00+00:00",
-            "temperature_f": 62.6,
-            "temperature_c": 17,
-            "humidity": 93.838813960785,
+            "timestamp": "2026-12-15T12:00:00+00:00",
+            "temperature_f": null,
+            "temperature_c": null,
+            "humidity": null,
             "wind_speed_mph": null,
             "wind_direction": null,
-            "description": "Light Rain and Fog/Mist"
+            "description": "Cloudy"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Tonight",
-                "startTime": "2026-12-14T22:00:00-05:00",
-                "endTime": "2026-12-15T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 56,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 98
-                },
-                "windSpeed": "18 to 26 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/night/rain,100?size=medium",
-                "shortForecast": "Rain",
-                "detailedForecast": "Rain and patchy fog. Cloudy, with a low around 56. South wind 18 to 26 mph, with gusts as high as 51 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
-            },
-            {
-                "number": 2,
-                "name": "Tuesday",
-                "startTime": "2026-12-15T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-15T07:00:00-05:00",
                 "endTime": "2026-12-15T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 66,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 36
+                    "value": 50
                 },
-                "windSpeed": "7 to 17 mph",
+                "windSpeed": "6 to 12 mph",
                 "windDirection": "SW",
-                "icon": "https://api.weather.gov/icons/land/day/rain,40/rain,20?size=medium",
+                "icon": "https://api.weather.gov/icons/land/day/rain,40/rain,50?size=medium",
                 "shortForecast": "Chance Light Rain",
-                "detailedForecast": "A chance of rain and patchy fog before 4pm, then patchy fog and a slight chance of rain. Cloudy, with a high near 66. Southwest wind 7 to 17 mph, with gusts as high as 33 mph. Chance of precipitation is 40%. New rainfall amounts between a quarter and half of an inch possible."
+                "detailedForecast": "A chance of rain and patchy fog. Cloudy, with a high near 66. Southwest wind 6 to 12 mph, with gusts as high as 24 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-15T18:00:00-05:00",
+                "endTime": "2026-12-16T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 52,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 79
+                },
+                "windSpeed": "7 to 10 mph",
+                "windDirection": "S",
+                "icon": "https://api.weather.gov/icons/land/night/rain,60/rain,80?size=medium",
+                "shortForecast": "Light Rain",
+                "detailedForecast": "Rain and patchy fog. Cloudy, with a low around 52. South wind 7 to 10 mph. Chance of precipitation is 80%. New rainfall amounts between a quarter and half of an inch possible."
             }
         ]
     },
-    "weather_report": "As the night deepens in Boston, the air is thick with the promise of rain, cloaked in a shroud of patchy fog that swirls around the city. A soft melancholy blankets the streets, whispering secrets from the low clouds that hover just above. The temperature dips to a mild 56, and the brisk south wind carries with it a playful edge, rustling through the leaves, bringing moments of clarity amidst the mist. As the rain begins its gentle cascade, one can almost hear the soft patter against rooftops, a soothing lullaby for those tucked away indoors. \n\nFor Tuesday, the fog lingers, making swift exits before dusk, leaving behind a day marked by the faint chance of rain. Dressed in layers\u2014a light jacket over a cozy sweater\u2014one can stroll through the damp streets or cozy up in a caf\u00e9 with a warm cup, letting the day unfold slowly, as the world outside blurs softly, waiting for the sun to break through with its reassuring sheen. It\u2019s a day made for gentle exploration, perhaps a visit to a cherished bookstore or an afternoon spent watching the raindrops race down the window. The comfort of the familiar is a treasure, even as the sky remains a muted canvas of gray.",
-    "color_code": "#A9A9A9",
-    "timestamp": "2026-12-15 03:16:46"
+    "weather_report": "In Boston, a muted dawn unfurls, draped in heavy clouds that murmur with the promise of rain. The air holds a damp coolness, a sign of the moisture suspended, swirling in the fragile tendrils of patchy fog. As the day progresses, expect the skies to remain overcast, with a notable chill clinging to the air, a subtle reminder of the season. With temperatures peeking near a comfortable 66 degrees, the winds will whisper softly from the southwest, though brief gusts may disrupt that serenity, carrying the scent of impending rain.\n\nAs the sun wanes and evening approaches, the fog thickens, ushering in a more persistent rainfall, marking the transition to a cozier atmosphere. With lows dipping into the low 50s, one might find comfort in layered clothing \u2014 a soft sweater beneath a waterproof jacket, perhaps rounding out the ensemble with sturdy shoes that can brave the puddles. In this kind of weather, a gentle stroll through one of Boston's historic neighborhoods can be quite rewarding; the rain-soaked streets may glisten under the muted lights, creating a quiet, introspective charm that invites contemplation. Alternatively, seeking refuge in a cozy caf\u00e9 with a warm beverage allows for a cozy escape, perfect for observing the world as it unfurls in the rain.",
+    "color_code": "#A6A6A6",
+    "timestamp": "2026-12-15 07:18:43"
 }
