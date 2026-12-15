@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-14T19:45:00+00:00",
+            "timestamp": "2026-12-15T00:05:00+00:00",
             "temperature_f": 59.0,
             "temperature_c": 15,
-            "humidity": 82.261352957573,
-            "wind_speed_mph": 41.39344800000001,
-            "wind_direction": 170,
-            "description": "Mostly Cloudy"
+            "humidity": 87.83845905654,
+            "wind_speed_mph": 24.884388,
+            "wind_direction": 150,
+            "description": "Cloudy"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-12-14T15:00:00-05:00",
-                "endTime": "2026-12-14T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 62,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 40
-                },
-                "windSpeed": "15 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/rain,40?size=medium",
-                "shortForecast": "Chance Light Rain",
-                "detailedForecast": "A chance of rain. Cloudy, with a high near 62. South wind around 15 mph, with gusts as high as 30 mph. Chance of precipitation is 40%. New rainfall amounts less than a tenth of an inch possible."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-12-14T18:00:00-05:00",
+                "startTime": "2026-12-14T19:00:00-05:00",
                 "endTime": "2026-12-15T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 56,
@@ -53,10 +34,29 @@
                 "icon": "https://api.weather.gov/icons/land/night/rain,100?size=medium",
                 "shortForecast": "Rain",
                 "detailedForecast": "Rain and patchy fog. Cloudy, with a low around 56. South wind 16 to 26 mph, with gusts as high as 51 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Tuesday",
+                "startTime": "2026-12-15T06:00:00-05:00",
+                "endTime": "2026-12-15T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 66,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 36
+                },
+                "windSpeed": "7 to 17 mph",
+                "windDirection": "SW",
+                "icon": "https://api.weather.gov/icons/land/day/rain,40/rain,20?size=medium",
+                "shortForecast": "Chance Light Rain",
+                "detailedForecast": "A chance of rain and patchy fog before 4pm, then patchy fog and a slight chance of rain. Cloudy, with a high near 66. Southwest wind 7 to 17 mph, with gusts as high as 33 mph. Chance of precipitation is 40%. New rainfall amounts between a quarter and half of an inch possible."
             }
         ]
     },
-    "weather_report": "This afternoon, Boston is enveloped in a heavy cloak of clouds, a cerulean sky hidden from view. The air carries a hint of moisture, promising rain as brisk south winds dance through the streets, rustling the leaves and encouraging a gentle shiver down the spine. A high around sixty-two teeters on the edge of comfort; it is a day known more for its solemnity than for its warmth. As daylight wanes, the forecast assures a continuation of this misty tableau, with rain weaving through the city, bringing along patches of fog to wrap around familiar corners. The temperature will linger near fifty-six, accentuated by gusts that may chill the bones; certainly not a day to venture out without a sturdy jacket and an umbrella clutched at the ready.\n\nSuch conditions invite a quieter afternoon, perhaps spent within the warm embrace of a cozy caf\u00e9, where the aroma of freshly brewed coffee intertwines with the muffled sounds of conversation. Alternatively, a visit to a local bookstore might provide refuge, as one loses themselves in the pages of forgotten tales while the rain patters against the windows. As darkness falls and the streets begin to glisten, one can appreciate the captivating beauty of the city as it reflects the soft glow of streetlamps, a reminder that even the greyest of days holds a certain charm. Embrace the opportunity to find solace indoors while treasuring this moment of serene reflection, before the possibly dramatic weather sends you scurrying.",
-    "color_code": "#A9A9A9",
-    "timestamp": "2026-12-14 15:11:57"
+    "weather_report": "As darkness settles over Boston this evening, a soft rain patters against the pavements, ushering in a heavy fog that wraps the city in a shroud of muted tones. The clouds loom, heavy and pervasive, casting a blanket of gray that continues to obscure the edges of the skyline. The air is brisk, the wind carrying an unmistakable chill\u2014perhaps not biting, but rather insistent, urging you to bundle up. With a low hovering around a mild 56 degrees, this evening calls for a cozy wrap or a well-fitted jacket, ideally coupled with a sturdy umbrella to stave off the drizzling rain.\n\nAs we look towards tomorrow, the promise of patchy fog and an occasional sprinkle lingers, hinting at a slow continuation of tonight\u2019s weather. The temperatures may rise slightly, with the day offering a high near 66, though the comfort of warmth comes with the understanding that the dampness will persist. A mild breeze might rustle through the streets, playful yet formidable, nudging you to add a light layer beneath your coat. Given the weather, a leisurely stroll through an art-filled caf\u00e9 or an intimate corner bookshop would provide a serene escape. Alternatively, an afternoon spent immersed in the comfort of home\u2014with a good book or favorite movie\u2014might just be the perfect antidote to the chill.",
+    "color_code": "#746C84",
+    "timestamp": "2026-12-14 19:33:14"
 }
