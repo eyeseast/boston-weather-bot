@@ -7,33 +7,33 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-16T11:40:00+00:00",
+            "timestamp": "2026-12-16T15:50:00+00:00",
             "temperature_f": 53.6,
             "temperature_c": 12,
             "humidity": 93.602371756764,
-            "wind_speed_mph": 20.696724000000003,
-            "wind_direction": 120,
-            "description": "Light Rain"
+            "wind_speed_mph": 12.401928,
+            "wind_direction": 50,
+            "description": "Light Rain and Fog/Mist"
         },
         "forecast": [
             {
                 "number": 1,
                 "name": "Today",
-                "startTime": "2026-12-16T07:00:00-05:00",
+                "startTime": "2026-12-16T11:00:00-05:00",
                 "endTime": "2026-12-16T18:00:00-05:00",
                 "isDaytime": true,
-                "temperature": 58,
+                "temperature": 54,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 53
+                    "value": 76
                 },
-                "windSpeed": "6 to 18 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/day/rain,40/rain,50?size=medium",
-                "shortForecast": "Chance Light Rain",
-                "detailedForecast": "A chance of rain. Mostly cloudy. High near 58, with temperatures falling to around 41 in the afternoon. South wind 6 to 18 mph, with gusts as high as 37 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
+                "windSpeed": "6 to 26 mph",
+                "windDirection": "W",
+                "icon": "https://api.weather.gov/icons/land/day/rain,70/rain,80?size=medium",
+                "shortForecast": "Light Rain",
+                "detailedForecast": "Rain. Mostly cloudy. High near 54, with temperatures falling to around 40 in the afternoon. West wind 6 to 26 mph, with gusts as high as 47 mph. Chance of precipitation is 80%. New rainfall amounts between a tenth and quarter of an inch possible."
             },
             {
                 "number": 2,
@@ -41,22 +41,22 @@
                 "startTime": "2026-12-16T18:00:00-05:00",
                 "endTime": "2026-12-17T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 28,
+                "temperature": 31,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 32
+                    "value": 26
                 },
-                "windSpeed": "9 to 18 mph",
+                "windSpeed": "16 to 26 mph",
                 "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/night/rain,30/few?size=medium",
+                "icon": "https://api.weather.gov/icons/land/night/rain,30/wind_few?size=medium",
                 "shortForecast": "Chance Light Rain then Mostly Clear",
-                "detailedForecast": "A chance of rain before 7pm. Mostly clear, with a low around 28. West wind 9 to 18 mph, with gusts as high as 37 mph. Chance of precipitation is 30%."
+                "detailedForecast": "A chance of rain before 8pm. Mostly clear, with a low around 31. West wind 16 to 26 mph, with gusts as high as 49 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
             }
         ]
     },
-    "weather_report": "This morning in Boston, the atmosphere is imbued with the kind of subdued energy that tends to accompany overcast skies. A shroud of gray cloaks the horizon, hinting at a day that may oscillate between the sporadic dance of rain and the resolute embrace of clouds. As the sun struggles to break through, the temperature hovers, teasingly fluctuating around the chill of the mid-fifties before dipping into the cool bite of the low thirties later in the evening. The gusty winds add a briskness, frolicking through the streets with a playful insistence, reminding passersby to secure their hats lest they be whisked away.\n\nFor those venturing out, it's advisable to don layers\u2014a light waterproof jacket over a warmer sweater might provide the perfect balance between comfort and protection from the elements. It\u2019s an ideal day for a contemplative stroll through the Boston Common, where one might relish the soothing sounds of nature accented by the rustle of leaves, or perhaps duck into a cozy caf\u00e9 with a book in hand, savoring a warm drink while the rain occasionally taps against the window. While the day holds the allure of quiet introspection, the wind's playful manner beckons one to remain resilient, adapting to the whims of this changeable December day.",
-    "color_code": "#A9A9A9",
-    "timestamp": "2026-12-16 07:13:44"
+    "weather_report": "In Boston today, the air holds a chill as rain drums softly against the pavement, blurring the outlines of familiar streets. This morning's clouds hang heavy, shrouding the skyline and drenching the city in a muted gray. Winds, fierce and blustery, whip around corners like playful spirits, lending a bite to the atmosphere. As the hours roll on, temperatures are expected to retreat into the depths of a brisk afternoon, urging all to seek warmth and shelter from the elements. The promise of rain lingers, though it may fade into clearer skies as evening approaches, where the chance of precipitation dwindles.\n\nIt would be wise to bundle up in layers, draping yourself in a sturdy coat and perhaps a scarf to shield against the chill. A sturdy umbrella or rain jacket might be your faithful companion if venturing outdoors. Given the weather, one might find solace in cozy cafes, sipping a warm drink while watching the world pass by through foggy windows. Alternatively, a quiet afternoon loitering in a local bookstore could offer a perfect escape from the dreary clutches of a rain-soaked day. Embrace the comfort of indoor pursuits as the city waits patiently for brighter moments to shine through the clouds.",
+    "color_code": "#A6A8AB",
+    "timestamp": "2026-12-16 11:08:55"
 }
