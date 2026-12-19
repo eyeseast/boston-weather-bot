@@ -7,10 +7,10 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-19T07:55:00+00:00",
-            "temperature_f": 24.8,
-            "temperature_c": -4,
-            "humidity": 85.967788086354,
+            "timestamp": "2026-12-19T11:55:00+00:00",
+            "temperature_f": 21.2,
+            "temperature_c": -6,
+            "humidity": 100,
             "wind_speed_mph": 0.0,
             "wind_direction": 0,
             "description": "Clear"
@@ -18,27 +18,8 @@
         "forecast": [
             {
                 "number": 1,
-                "name": "Tonight",
-                "startTime": "2026-12-18T23:00:00-05:00",
-                "endTime": "2026-12-19T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 30,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 1
-                },
-                "windSpeed": "8 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 30. West wind around 8 mph."
-            },
-            {
-                "number": 2,
-                "name": "Saturday",
-                "startTime": "2026-12-19T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-19T07:00:00-05:00",
                 "endTime": "2026-12-19T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 40,
@@ -48,15 +29,34 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "5 to 9 mph",
+                "windSpeed": "2 to 6 mph",
+                "windDirection": "W",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+                "shortForecast": "Partly Sunny",
+                "detailedForecast": "Partly sunny. High near 40, with temperatures falling to around 33 in the afternoon. West wind 2 to 6 mph."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-19T18:00:00-05:00",
+                "endTime": "2026-12-20T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 23,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 3
+                },
+                "windSpeed": "5 mph",
                 "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny. High near 40, with temperatures falling to around 33 in the afternoon. Northwest wind 5 to 9 mph."
+                "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
+                "shortForecast": "Mostly Cloudy",
+                "detailedForecast": "Mostly cloudy, with a low around 23. Northwest wind around 5 mph."
             }
         ]
     },
-    "weather_report": "As the quiet hours of early morning stretch into Boston, the atmosphere feels poised and tranquil, the cityscape softly illuminated by twinkling lights that punctuate the night. Tonight, a chill settles in, the air crisp and clear, beckoning memories of winter's encroachment. With temperatures dipping to around thirty degrees and a gentle west wind, it\u2019s a time to bundle up and savor the serenity that the night brings, perhaps enjoying a quiet cup of tea or slipping into a favorite novel.\n\nMoving into Saturday, the sky promises to awaken under the sun's watchful gaze, offering glimpses of warmth amidst the winter chill. As the dawn unfolds, anticipate a transition to mostly sunny conditions, with the day\u2019s high resting near forty\u2014a brief moment of joy before the afternoon chill settles once more. Wearing layers will be prudent; a warm jacket embraced by a trusty scarf will carry you comfortably through this gentle rollercoaster of temperature. Perhaps it\u2019s an ideal time for a leisurely walk along the Charles, where the sun's reflection dances upon the water's surface, or a visit to a local caf\u00e9 to indulge in the simple pleasure of a warm drink while enjoying the hustle of life unfurling. In this quiet corner of the world, each moment holds its own charm, waiting to be savored.",
-    "color_code": "#6B8E23",
-    "timestamp": "2026-12-19 03:11:19"
+    "weather_report": "In the quiet heart of Boston, a soft morning unfolds, kissed by a delicate balance of sun and clouds. The air carries a crispness that hints at winter's embrace, promising a high lingering near 40 before succumbing to a cooler afternoon chill, where temperatures are likely to hover around 33. A gentle west wind whispers through the streets, creating an inviting atmosphere for those willing to step outside. Tonight, the clouds will deepen, wrapping the city in a blanket of gray, with temperatures dipping to a brisk 23, perfect for cozy indoor gatherings as the day wanes.\n\nAs you prepare for the day ahead, consider dressing in layers to navigate the coolness with comfort\u2014perhaps a warm scarf or a light jacket over a snug sweater. The clarity of the morning invites contemplation, making it an ideal moment for a solitary walk among the softly rustling trees in one of Boston's many parks. Alternatively, a visit to a favorite coffee shop, where the rich aroma of freshly brewed blends welcomes you, offers a pleasant retreat from the chill. Embrace the day with an awareness of its beauty and the promise of warmth awaiting as night descends.",
+    "color_code": "#A8C1D6",
+    "timestamp": "2026-12-19 07:11:45"
 }
