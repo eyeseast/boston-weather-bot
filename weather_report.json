@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-20T19:45:00+00:00",
-            "temperature_f": 37.4,
-            "temperature_c": 3,
-            "humidity": 44.272699174859,
-            "wind_speed_mph": 16.589592000000003,
-            "wind_direction": 260,
-            "description": "Clear"
+            "timestamp": "2026-12-20T23:05:00+00:00",
+            "temperature_f": 30.2,
+            "temperature_c": -1,
+            "humidity": 59.032659326235,
+            "wind_speed_mph": 12.401928,
+            "wind_direction": 220,
+            "description": "Mostly Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-12-20T15:00:00-05:00",
-                "endTime": "2026-12-20T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 38,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 3
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
-                "shortForecast": "Sunny",
-                "detailedForecast": "Sunny, with a high near 38. West wind around 6 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-12-20T18:00:00-05:00",
+                "startTime": "2026-12-20T19:00:00-05:00",
                 "endTime": "2026-12-21T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 29,
@@ -53,10 +34,29 @@
                 "icon": "https://api.weather.gov/icons/land/night/bkn/snow,70?size=medium",
                 "shortForecast": "Mostly Cloudy then Slight Chance Snow Showers",
                 "detailedForecast": "A slight chance of snow showers between 1am and 2am, then a slight chance of rain showers between 2am and 3am, then rain and snow showers likely. Mostly cloudy, with a low around 29. Southwest wind around 6 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Monday",
+                "startTime": "2026-12-21T06:00:00-05:00",
+                "endTime": "2026-12-21T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 46,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 49
+                },
+                "windSpeed": "7 to 16 mph",
+                "windDirection": "W",
+                "icon": "https://api.weather.gov/icons/land/day/snow,50/sct?size=medium",
+                "shortForecast": "Chance Rain And Snow Showers then Mostly Sunny",
+                "detailedForecast": "A chance of rain and snow showers before 8am. Mostly sunny. High near 46, with temperatures falling to around 40 in the afternoon. West wind 7 to 16 mph, with gusts as high as 33 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
             }
         ]
     },
-    "weather_report": "In Boston this afternoon, the sun casts a gentle glow over the city, illuminating the surroundings with a crisp clarity that invites long walks and quiet contemplation. The high temperature of 38 degrees feels invigorating under the mild west wind, as the city begins to stir in the late afternoon light. As the day wanes, however, the atmosphere shifts. A blanket of clouds prepares to settle in, hinting at evening showers\u2014a blend of rain and snow that will weave through the night. With a low settling around 29 degrees, expect a light dusting of snow, as the weather transitions to a more wintry embrace, turning serene scenes into perhaps a bit of a slippery affair.\n\nAs you step outside, consider donning layers to navigate the chill of the late afternoon and the impending dampness. A warm coat, perhaps a wool scarf, and sturdy footwear would make for a wise choice. The pleasant clarity of the day invites one to linger a while, perhaps to meander through a local park or stop by a cozy caf\u00e9 for a warming beverage, while there\u2019s still a semblance of light. All in all, the day holds an alluring blend of sharp winter brightness tempered with a whisper of impending snow\u2014a reminder of the season\u2019s charm, urging a gentle retreat into the warmth of home as evening approaches.",
-    "color_code": "#B3C7D2",
-    "timestamp": "2026-12-20 15:12:58"
+    "weather_report": "The evening in Boston drapes a blanket of coolness over the city as temperatures settle around 29 degrees, culminating in a rather contemplative ambiance. As one looks out into the night, a light mist of possible snow mingles with the anticipation of brief rain showers, a harbinger of the transitional weather that dances between the crisp clarity of winter and the soft touch of warmer days. With a southwest wind whispering gently at about six miles per hour, the weather bears a hint of unpredictability; the forecast suggests a likelihood for snowfall and rain as the hours unfold into the early morning.\n\nAs dawn approaches tomorrow, the city will awaken to the flirtation of sunlight, toying with clouds before giving way to mostly clear skies, albeit with the reality of temps dipping back to a brisk 40 degrees in the afternoon. For those traipsing through this winter\u2019s landscape, layering is key\u2014think a cozy scarf and a warm jacket, perhaps paired with sturdy boots to navigate the slick streets. This chilly day is best embraced with a leisurely stroll through your favorite local caf\u00e9 or a stroll along the water, where the rising sun reflects off the frosted earth, offering a moment of calm before the day slips into the rhythm of city life.",
+    "color_code": "#A9B0BC",
+    "timestamp": "2026-12-20 19:30:23"
 }
