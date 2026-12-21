@@ -7,10 +7,10 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-21T15:30:00+00:00",
+            "timestamp": "2026-12-21T19:20:00+00:00",
             "temperature_f": 46.4,
             "temperature_c": 8,
-            "humidity": 53.021005417931,
+            "humidity": null,
             "wind_speed_mph": null,
             "wind_direction": null,
             "description": "Clear"
@@ -18,8 +18,8 @@
         "forecast": [
             {
                 "number": 1,
-                "name": "Today",
-                "startTime": "2026-12-21T11:00:00-05:00",
+                "name": "This Afternoon",
+                "startTime": "2026-12-21T15:00:00-05:00",
                 "endTime": "2026-12-21T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 47,
@@ -27,13 +27,13 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 1
+                    "value": 2
                 },
-                "windSpeed": "13 to 21 mph",
+                "windSpeed": "13 to 18 mph",
                 "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/day/wind_few?size=medium",
+                "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
                 "shortForecast": "Sunny",
-                "detailedForecast": "Sunny. High near 47, with temperatures falling to around 40 in the afternoon. West wind 13 to 21 mph, with gusts as high as 37 mph."
+                "detailedForecast": "Sunny. High near 47, with temperatures falling to around 41 in the afternoon. West wind 13 to 18 mph, with gusts as high as 33 mph."
             },
             {
                 "number": 2,
@@ -41,22 +41,22 @@
                 "startTime": "2026-12-21T18:00:00-05:00",
                 "endTime": "2026-12-22T06:00:00-05:00",
                 "isDaytime": false,
-                "temperature": 27,
+                "temperature": 28,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 0
+                    "value": 2
                 },
                 "windSpeed": "5 to 12 mph",
                 "windDirection": "W",
                 "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
                 "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 27. West wind 5 to 12 mph, with gusts as high as 22 mph."
+                "detailedForecast": "Mostly clear, with a low around 28. West wind 5 to 12 mph, with gusts as high as 22 mph."
             }
         ]
     },
-    "weather_report": "In the heart of winter, Boston reveals itself under the gentle caress of a crisp and clear December day. The sun glimmers in the sky, casting a warm glow amid the chill that clings to the air. Temperatures, having peaked near 47 degrees, will gracefully descend to around 40 as the afternoon progresses, under the watchful eye of a brisk west wind that tips its hat at 13 to 21 mph, occasionally veering into gusts that remind us of winter\u2019s bite. The overarching clarity of the day amplifies the allure of the city, its landmarks standing stark against the blue expanse, while the absence of fog enhances visibility for all who wander outdoors.\n\nAs night approaches, the promise of a tranquil evening unfolds, with temperatures dipping to a cozy 27 degrees. The waning breeze calms to a gentle whisper, making it a perfect occasion to don a warm coat and perhaps curl up with a good book at a local caf\u00e9, savoring the aroma of freshly brewed coffee. For those feeling adventurous, a leisurely stroll through the city\u2019s quiet streets would be an invigorating choice, with the brisk air serving not only to invigorate the spirit but also to bring a touch of solitude beneath the star-speckled sky. Whatever the choice, the day invites both warmth and contemplation, as the city of Boston embraces the gentle transition from day to night.",
-    "color_code": "#A9C3E8",
-    "timestamp": "2026-12-21 11:11:01"
+    "weather_report": "The afternoon unfolds over Boston with a crisp vibrancy that hints at winter's presence, offering a sunlit vista uplifting the spirit. As the sun casts its golden glow across the skyline, temperatures gently descend, creating an invigorating chill in the air accented by a brisk westerly breeze. Today\u2019s clear blue sky invites a sense of peace, the kind of day that encourages reflection during a solitary walk along the Charles River or perhaps a leisurely exploration of the quaint cobblestone streets that echo the city\u2019s rich history.\n\nAs evening approaches, the dialogue of nature shifts. The sun surrenders to twilight, revealing a tranquil canvas overhead as stars begin to twinkle in the cool expanse. With temperatures dipping to a chilly embrace, it would be wise to don a warm coat and perhaps a wool scarf, allowing for comfort as one traverses the city\u2019s festive streets. The bustling caf\u00e9s and restaurants beckon, promising cozy retreats filled with the aroma of spiced drinks and warm pastries. Should one venture out, the heart of Boston, alive with the laughter of its inhabitants, has much to offer on this clear, wintry afternoon, inviting moments of simple joy and connection.",
+    "color_code": "#A8C5E1",
+    "timestamp": "2026-12-21 15:09:49"
 }
