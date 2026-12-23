@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-23T07:35:00+00:00",
-            "temperature_f": 24.8,
-            "temperature_c": -4,
-            "humidity": 92.748266931412,
+            "timestamp": "2026-12-23T11:55:00+00:00",
+            "temperature_f": 30.2,
+            "temperature_c": -1,
+            "humidity": 92.920792863957,
             "wind_speed_mph": 0.0,
             "wind_direction": 0,
-            "description": "Clear"
+            "description": "Mostly Cloudy"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-12-23T03:00:00-05:00",
-                "endTime": "2026-12-23T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 32,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "windSpeed": "5 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 32. Southeast wind around 5 mph."
-            },
-            {
-                "number": 2,
-                "name": "Wednesday",
-                "startTime": "2026-12-23T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-23T07:00:00-05:00",
                 "endTime": "2026-12-23T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 56,
@@ -53,10 +34,29 @@
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
                 "shortForecast": "Partly Sunny",
                 "detailedForecast": "Partly sunny, with a high near 56. Southeast wind 5 to 8 mph."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-23T18:00:00-05:00",
+                "endTime": "2026-12-24T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 50,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 28
+                },
+                "windSpeed": "6 to 13 mph",
+                "windDirection": "SE",
+                "icon": "https://api.weather.gov/icons/land/night/bkn/rain,30?size=medium",
+                "shortForecast": "Mostly Cloudy then Chance Light Rain",
+                "detailedForecast": "A chance of rain after 3am. Mostly cloudy. Low around 50, with temperatures rising to around 56 overnight. Southeast wind 6 to 13 mph, with gusts as high as 23 mph. Chance of precipitation is 30%."
             }
         ]
     },
-    "weather_report": "As the early hours of Wednesday unfold in Boston, a gentle calm blankets the city, set against a backdrop of mostly clear skies. The tranquil atmosphere hints at the cooler temperatures of the night, with a drop to around 32 degrees. Any lingering chill in the air is met with the whisper of a southeast breeze, brushing lightly against the skin. \n\nAs the day progresses, a shift begins. Partly sunny skies will allow the sun to peek through, promising a mild high near 56. This delicate balance of warmth and coolness creates an inviting ambiance, perfect for a leisurely day outdoors. As you prepare to step outside, consider layering your attire; a light jacket over a cozy sweater offers comfort without the burden of excessive warmth. \n\nThe pleasant weather invites an array of activities. Perhaps it\u2019s a perfect moment to wander along the Charles River, where the reflections dance upon the waters\u2019 surface, or to explore a quaint caf\u00e9, savoring a mug of coffee while watching the world meander by. The crisp air is perfect for a stroll through the neighborhood, where the sights and sounds of the city intertwine with the tales carried in the breeze. In this season, embrace the simple joys\u2014each breath of fresh air a reminder of the beauty found within the everyday.",
-    "color_code": "#A9BEC9",
-    "timestamp": "2026-12-23 03:13:06"
+    "weather_report": "As dawn breaks over Boston, the air holds a gentle chill that hints at the morning's delicate balance between past and present. The sky, draped in muted pastels, suggests a moment of calm before an impending shift. Currently, the horizon is softly obscured beneath a veil of clouds, hinting at the rain that may soon come to join the dawning day. Today carries the promise of transition, with temperatures creeping toward a more temperate embrace. As the hours pass, a modest southeast breeze will accompany unsuspecting pedestrians, whisking away any remnants of the night\u2019s coolness.\n\nFor those venturing out, layers would be the wisest choice; a light jacket will suffice against the brisk air, while a sensible choice of footwear ensures comfort on the slightly damp streets. As the day unfolds, consider indulging in a quiet stroll through the nearby parks, where the rustle of leaves resonates with the whispers of a gentle wind. Visiting a local caf\u00e9 for a warm drink could also offer a moment of respite, watching as the world awakens in shades of gray and anticipation. Though the weather may seem dreary, it holds a charm all its own\u2014a reminder that even on muted days, life's simple pleasures await discovery.",
+    "color_code": "#B0C4D9",
+    "timestamp": "2026-12-23 07:13:52"
 }
