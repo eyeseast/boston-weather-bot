@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-24T07:00:00+00:00",
-            "temperature_f": 57.2,
-            "temperature_c": 14,
-            "humidity": 82.135480367498,
-            "wind_speed_mph": null,
-            "wind_direction": null,
-            "description": "Mostly Cloudy"
+            "timestamp": "2026-12-24T11:55:00+00:00",
+            "temperature_f": 59.0,
+            "temperature_c": 15,
+            "humidity": 82.261352957573,
+            "wind_speed_mph": 45.581112000000005,
+            "wind_direction": 150,
+            "description": "Cloudy"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-12-24T03:00:00-05:00",
-                "endTime": "2026-12-24T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 44,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 32
-                },
-                "windSpeed": "13 mph",
-                "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/rain,30?size=medium",
-                "shortForecast": "Chance Light Rain",
-                "detailedForecast": "A chance of rain. Cloudy. Low around 44, with temperatures rising to around 54 overnight. Southeast wind around 13 mph, with gusts as high as 28 mph. Chance of precipitation is 30%."
-            },
-            {
-                "number": 2,
-                "name": "Thursday",
-                "startTime": "2026-12-24T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-24T07:00:00-05:00",
                 "endTime": "2026-12-24T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 64,
@@ -48,15 +29,34 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 100
                 },
-                "windSpeed": "14 to 26 mph",
+                "windSpeed": "18 to 26 mph",
                 "windDirection": "S",
                 "icon": "https://api.weather.gov/icons/land/day/rain,90/rain,100?size=medium",
                 "shortForecast": "Rain",
-                "detailedForecast": "Rain. Cloudy, with a high near 64. South wind 14 to 26 mph, with gusts as high as 49 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+                "detailedForecast": "Rain. Cloudy, with a high near 64. South wind 18 to 26 mph, with gusts as high as 49 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-24T18:00:00-05:00",
+                "endTime": "2026-12-25T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 43,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 100
+                },
+                "windSpeed": "15 to 25 mph",
+                "windDirection": "S",
+                "icon": "https://api.weather.gov/icons/land/night/tsra,100?size=medium",
+                "shortForecast": "Rain",
+                "detailedForecast": "Rain before 7pm, then rain and a slight chance of thunderstorms. Cloudy. Low around 43, with temperatures rising to around 53 overnight. South wind 15 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible."
             }
         ]
     },
-    "weather_report": "As the quiet of the night envelops Boston, a subtle chill lingers in the air, hinting at the moisture poised to drench the city come dawn. The darkened sky, heavy with clouds, casts a muted pallor over the landscape, where streetlights flicker like distant stars swallowed by a fog of urban haze. A gentle breeze whispers of rain, promising what feels like an embrace of warmth to rise through the night, urging the temperature toward the mildness of 54 degrees. This evening's atmosphere carries a sense of anticipation, a familiar scent of petrichor that soon might dance on the air beneath the muted glow of city lights.\n\nAs morning breaks, the forecast delivers a promise of rain, with consistent clouds overhead and a taste of the dramatic in the robust winds. With gusts reaching up to 49 mph, the day\u2019s energy will render outdoor ventures less than ideal. A sturdy jacket, perhaps layered over a knitted sweater, would be prudent; consider sturdy shoes to navigate puddles forming on the sidewalks. The rain might lend itself perfectly to a leisurely afternoon reading in a caf\u00e9, or perhaps a spirited exploration of indoor art installations, where the only drumming you\u2019ll hear is from the rain against the window\u2014a perfect backdrop to a day dedicated to reminiscence or reflection.",
-    "color_code": "#484847",
-    "timestamp": "2026-12-24 03:13:13"
+    "weather_report": "Boston awakes this morning under a heavy blanket of clouds, the sky a muted canvas of gray, promising rain that has already begun to kiss the city. With the air thick and damp, the ambiance is one of introspection and stillness. Today, the forecast forebodes relentless rain, accompanied by steadfast winds from the south that whip through the streets with a vigor, occasionally gusting in a blustery dance. As temperatures flirt with the low sixties, the prospect of staying indoors grows increasingly appealing.\n\nAs dusk approaches, the likelihood of thunder rumbles in like an unwelcome guest, though not without its charm. The evening will see temperatures gradually climb as night draws on, with the rain transforming the landscape into a shimmering tableau\u2014a reminder of nature's artistry, even when shrouded in gloom. Those venturing out would do well to arm themselves against the chill with a sturdy coat, comfortable footwear to brave the puddles, and an umbrella that can withstand the wind's playful assaults. \n\nIn these drizzly times, a caf\u00e9 with warm lights beckons, its window fogged and welcoming; conversations over steaming cups invite comfort. Alternatively, a leisurely stroll through Boston\u2019s historic streets, though a bit damp, can provide a meditative experience, the rain transforming sounds into whispers and the familiar sights into dreamlike vistas. Embrace the day as it unfolds, for even amidst overcast skies, a certain beauty lingers in the air.",
+    "color_code": "#7F8CBA",
+    "timestamp": "2026-12-24 07:13:54"
 }
