@@ -7,56 +7,56 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-23T15:15:00+00:00",
-            "temperature_f": 42.8,
-            "temperature_c": 6,
-            "humidity": 75.519709049237,
-            "wind_speed_mph": 0.0,
-            "wind_direction": 0,
-            "description": "Cloudy"
+            "timestamp": "2026-12-24T00:05:00+00:00",
+            "temperature_f": 48.2,
+            "temperature_c": 9,
+            "humidity": 87.289209441366,
+            "wind_speed_mph": 12.401928,
+            "wind_direction": 170,
+            "description": "Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Today",
-                "startTime": "2026-12-23T11:00:00-05:00",
-                "endTime": "2026-12-23T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 56,
+                "name": "Tonight",
+                "startTime": "2026-12-23T19:00:00-05:00",
+                "endTime": "2026-12-24T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 44,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 2
+                    "value": 31
                 },
-                "windSpeed": "8 mph",
+                "windSpeed": "5 to 15 mph",
                 "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-                "shortForecast": "Partly Sunny",
-                "detailedForecast": "Partly sunny, with a high near 56. Southeast wind around 8 mph."
+                "icon": "https://api.weather.gov/icons/land/night/ovc/rain,30?size=medium",
+                "shortForecast": "Cloudy then Chance Light Rain",
+                "detailedForecast": "A chance of rain after 3am. Cloudy. Low around 44, with temperatures rising to around 54 overnight. Southeast wind 5 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 30%. New rainfall amounts less than a tenth of an inch possible."
             },
             {
                 "number": 2,
-                "name": "Tonight",
-                "startTime": "2026-12-23T18:00:00-05:00",
-                "endTime": "2026-12-24T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 50,
+                "name": "Thursday",
+                "startTime": "2026-12-24T06:00:00-05:00",
+                "endTime": "2026-12-24T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 64,
                 "temperatureUnit": "F",
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 28
+                    "value": 100
                 },
-                "windSpeed": "6 to 13 mph",
+                "windSpeed": "17 to 29 mph",
                 "windDirection": "SE",
-                "icon": "https://api.weather.gov/icons/land/night/bkn/rain,30?size=medium",
-                "shortForecast": "Mostly Cloudy then Chance Light Rain",
-                "detailedForecast": "A chance of rain after 3am. Mostly cloudy. Low around 50, with temperatures rising to around 56 overnight. Southeast wind 6 to 13 mph, with gusts as high as 23 mph. Chance of precipitation is 30%."
+                "icon": "https://api.weather.gov/icons/land/day/rain,100?size=medium",
+                "shortForecast": "Heavy Rain",
+                "detailedForecast": "Rain. Cloudy, with a high near 64. Southeast wind 17 to 29 mph, with gusts as high as 51 mph. Chance of precipitation is 100%. New rainfall amounts between three quarters and one inch possible."
             }
         ]
     },
-    "weather_report": "In Boston today, a gentle interplay of sun and clouds casts a subdued glow over the city, while temperatures flirt with the mild threshold of fifty-six. The southeast wind whispers softly, moving through the streets, hinting at a tranquil afternoon. Yet, as night approaches, there\u2019s a tangible shift in the atmosphere\u2014the clouds thickening and promising raindrops that may begin their descent as the clock ticks past three. With temperatures remaining rather consistent, the night will offer an enveloping warmth, rising to meet the earlier day\u2019s high.\n\nAs for attire, layered clothing proves a prudent choice: a light sweater or a soft scarf paired with a comfortable jacket. The air carries a hint of moisture, so perhaps forego the suede in favor of something more forgiving should the skies decide to relent. For an afternoon activity, there\u2019s solace to be found in a leisurely visit to a local caf\u00e9, savoring a warm cup amidst the urban landscape or perhaps indulging in a serene walk along the Charles River, where the gentle lapping of water against the shore harmonizes with the distant hum of the city. This day, though layered in clouds, offers a reprieve that invites connection with both the outdoors and the vibrant heart of Boston life.",
-    "color_code": "#A4A8B1",
-    "timestamp": "2026-12-23 11:10:57"
+    "weather_report": "As evening settles over Boston, a veil of clouds envelops the city, hinting at the rain soon to come. The air is cool, weaving together the crispness of late autumn with the expectancy of moisture as temperatures rise gently throughout the night. With a whisper of southeast winds, you may feel the breeze stirring, promising an unsettled atmosphere ahead. Though the chance of rain lingers at about thirty percent now, it will soon swell to certainty, transforming the landscape into a portrait of precipitation come morning.\n\nAs tomorrow dawns, the rain is poised to drench the city, ushering in a high of near 64. With gusts threatening to dance vigorously through the streets, dress warmly yet practically\u2014layers will serve you best as you navigate the damp chill. Rain boots and a sturdy coat will prove invaluable, while an umbrella might be your best companion against the impending downpour. While the weather might be less than inviting, perhaps spend the day exploring the cozy enclaves of Boston's coffee shops or indulging in a good book by the window, watching the world glisten and glimmer outside.",
+    "color_code": "#4B4E6D",
+    "timestamp": "2026-12-23 19:25:13"
 }
