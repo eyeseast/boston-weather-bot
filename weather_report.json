@@ -7,10 +7,10 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-25T03:38:00+00:00",
-            "temperature_f": 62.059999999999995,
-            "temperature_c": 16.7,
-            "humidity": 93.226340261586,
+            "timestamp": "2026-12-25T11:50:00+00:00",
+            "temperature_f": 53.6,
+            "temperature_c": 12,
+            "humidity": 100,
             "wind_speed_mph": null,
             "wind_direction": null,
             "description": "Rain and Fog/Mist"
@@ -18,27 +18,8 @@
         "forecast": [
             {
                 "number": 1,
-                "name": "Tonight",
-                "startTime": "2026-12-24T23:00:00-05:00",
-                "endTime": "2026-12-25T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 41,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 100
-                },
-                "windSpeed": "10 to 20 mph",
-                "windDirection": "S",
-                "icon": "https://api.weather.gov/icons/land/night/rain,100?size=medium",
-                "shortForecast": "Rain",
-                "detailedForecast": "Rain and patchy fog. Cloudy. Low around 41, with temperatures rising to around 52 overnight. South wind 10 to 20 mph, with gusts as high as 39 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
-            },
-            {
-                "number": 2,
                 "name": "Christmas Day",
-                "startTime": "2026-12-25T06:00:00-05:00",
+                "startTime": "2026-12-25T07:00:00-05:00",
                 "endTime": "2026-12-25T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 50,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 97
+                    "value": 99
                 },
-                "windSpeed": "8 to 13 mph",
+                "windSpeed": "15 to 22 mph",
                 "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/day/rain,100/rain,40?size=medium",
+                "icon": "https://api.weather.gov/icons/land/day/rain,100/rain,20?size=medium",
                 "shortForecast": "Rain",
-                "detailedForecast": "Rain and patchy fog before 1pm. Partly sunny. High near 50, with temperatures falling to around 37 in the afternoon. West wind 8 to 13 mph, with gusts as high as 24 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+                "detailedForecast": "Rain before 1pm. Mostly cloudy. High near 50, with temperatures falling to around 37 in the afternoon. West wind 15 to 22 mph, with gusts as high as 36 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-25T18:00:00-05:00",
+                "endTime": "2026-12-26T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 28,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 6
+                },
+                "windSpeed": "14 to 18 mph",
+                "windDirection": "SW",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": "Mostly clear, with a low around 28. Southwest wind 14 to 18 mph, with gusts as high as 30 mph."
             }
         ]
     },
-    "weather_report": "As night envelops Boston, the air is thick with an impending rain that seems to wash over the city like a gentle, yet persistent embrace. The clouds hang heavy, cloaking the skyline in a shroud of gray, promising a downpour that may well transform the streets into glistening reflections of blossoming holiday lights. With temperatures ready to rise slightly over the course of the night, the atmosphere is ripe with the scent of damp earth and the murmur of a brisk wind that rattles through the branches, serving as a reminder of the season\u2019s chill.\n\nAs Christmas Day unfurls, the rain is expected to linger until midday, mingling with the fog that softens the world into a muted palette. But fear not, for as the clouds begin to part, a glimpse of sun may emerge, illuminating the remnants of winter in a softer glow. Temperatures will shift, descending as the day unfolds, and a hint of wind carries the promise of cooler air by afternoon. For this evolving weather, layers are the order of the day\u2014perhaps a warm sweater beneath a waterproof jacket, sturdy shoes prepared for the wet pavement, and an umbrella ready to shield against the remnants of the night\u2019s rainfall. Consider a leisurely stroll through a nearby caf\u00e9 where the warm steam escapes, or perhaps a visit to a cozy bookstore, where the gentle rustle of pages provides solace against the backdrop of a rainy Christmas.",
-    "color_code": "#6D7E8B",
-    "timestamp": "2026-12-24 23:12:07"
+    "weather_report": "As the dawn breaks on Christmas Day in Boston, a sense of muted anticipation settles over the city. This morning brings rain that will persist until early afternoon, draping the area in a shroud of gray. With the temperatures hovering around a mild 50 degrees, the air is filled with the earthy scent of moisture, yet the chill is quick to chase that warmth away. Winds gusting through the streets at up to 36 mph carry a sharpness, reminding us that winter is still here. The promise of rainfall, with amounts reaching nearly half an inch, suggests a wet morning of contemplation and quiet indoors.\n\nThis weather invites a tailored approach to the day. A warm coat layered over a cozy sweater, sturdy waterproof shoes, and a trusty umbrella will be essential for those braving the elements. The afternoon will clear slightly, presenting a chance for those with a penchant for brisk walks to venture outside, perhaps along the Charles River, though the better part of the day may well be spent indulging in hot tea and long conversations by the fireside. As the sun sets into a crisp evening, retreating into the warmth of home will feel especially inviting, with the promise of a quiet, contemplative night ahead.",
+    "color_code": "#C0C0C0",
+    "timestamp": "2026-12-25 07:13:25"
 }
