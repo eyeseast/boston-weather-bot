@@ -7,10 +7,10 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-27T07:55:00+00:00",
-            "temperature_f": 37.4,
-            "temperature_c": 3,
-            "humidity": 51.631857192882,
+            "timestamp": "2026-12-27T11:20:00+00:00",
+            "temperature_f": 30.2,
+            "temperature_c": -1,
+            "humidity": 80.082632632858,
             "wind_speed_mph": 0.0,
             "wind_direction": 0,
             "description": "Clear"
@@ -18,27 +18,8 @@
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-12-27T03:00:00-05:00",
-                "endTime": "2026-12-27T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 33,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 1
-                },
-                "windSpeed": "5 mph",
-                "windDirection": "SW",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 33. Southwest wind around 5 mph."
-            },
-            {
-                "number": 2,
-                "name": "Sunday",
-                "startTime": "2026-12-27T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-27T07:00:00-05:00",
                 "endTime": "2026-12-27T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 49,
@@ -53,10 +34,29 @@
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
                 "shortForecast": "Partly Sunny",
                 "detailedForecast": "Partly sunny, with a high near 49. South wind around 3 mph."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-27T18:00:00-05:00",
+                "endTime": "2026-12-28T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 38,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 57
+                },
+                "windSpeed": "1 to 13 mph",
+                "windDirection": "E",
+                "icon": "https://api.weather.gov/icons/land/night/bkn/rain,60?size=medium",
+                "shortForecast": "Mostly Cloudy then Light Rain Likely",
+                "detailedForecast": "Rain likely after 1am. Mostly cloudy. Low around 38, with temperatures rising to around 45 overnight. East wind 1 to 13 mph, with gusts as high as 24 mph. Chance of precipitation is 60%. New rainfall amounts less than a tenth of an inch possible."
             }
         ]
     },
-    "weather_report": "In the cool embrace of the early morning, Boston lies beneath a blanket of quiet, its streets still holding a hint of night\u2019s mysteries as faint starlight begins to withdraw. The air is crisp and carries an inviting chill, beckoning thoughts of cozy scarves and well-loved coats. As the sun peeks over the horizon, gently warming the day, the promise of a partly sunny Sunday emerges, soothing the senses with its anticipated glow. With a high flirting near 49 degrees, the day invites leisurely strolls through the park, perhaps with a steaming cup of coffee in hand, allowing one to bask in the gentle caress of the southern breeze, which might just whisper secrets of spring.\n\nGiven the seasonal chill, dressing in layers will be your companion, letting you gracefully adapt to the coolness of the early hours and the tender warmth of midday sun. Soft knits and woolen outerwear would harmonize beautifully with what today offers. As the world awakens, consider wandering down cobblestone streets or visiting a local bakery, inhaling the rich aromas of freshly baked bread mingling with the crisp winter air. The sun will rise higher, with the clarity of the sky providing a vivid backdrop for these simple pleasures, showcasing that even in the depths of winter, Boston holds countless opportunities for quiet moments of joy.",
-    "color_code": "#7B9A7E",
-    "timestamp": "2026-12-27 03:11:47"
+    "weather_report": "As dawn breaks over Boston, a gentle hush envelops the city, hinting at the day's possibilities. The chill in the air greets you like an old friend, a reminder of the season's embrace. Partly sunny skies stretch above, lending a muted warmth to the cool morning, though the promise of rain lingers like an uninvited guest on the horizon. As the day unfolds, temperatures will hover near a comfortable 49, inviting a relaxed pace while ensuring that a light jacket is your trusty companion against the easterly winds stirring softly at 3 mph.\n\nWhile the morning freshness holds its ground, tonight beckons with a change, as clouds gather and rain makes its entrance after 1 am, cloaked in a veil of moisture that elevates the temperature to a mild 45 overnight. With a 60% chance of precipitation looming, the evening may not lend itself to outdoor strolls, urging instead the coziness of home\u2014perhaps the joyous company of a good book or a treasured film. As a keen observer of the day, you might find solace in the simplicity of life unfolding around you, indulging in the warm embrace of a favorite caf\u00e9, where the aroma of freshly brewed coffee invites connection and calm. All in all, today\u2019s Boston promises the subtle balance of a crisp winter day, offering the chance to savor the moments that make the ordinary feel extraordinary.",
+    "color_code": "#A6A8AB",
+    "timestamp": "2026-12-27 07:12:54"
 }
