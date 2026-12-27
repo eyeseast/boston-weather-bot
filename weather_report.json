@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-26T19:30:00+00:00",
-            "temperature_f": 46.4,
-            "temperature_c": 8,
-            "humidity": 31.299709499712,
-            "wind_speed_mph": null,
-            "wind_direction": null,
+            "timestamp": "2026-12-26T23:50:00+00:00",
+            "temperature_f": 42.8,
+            "temperature_c": 6,
+            "humidity": 45.165282960847,
+            "wind_speed_mph": 33.17918400000001,
+            "wind_direction": 240,
             "description": "Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-12-26T15:00:00-05:00",
-                "endTime": "2026-12-26T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 44,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 1
-                },
-                "windSpeed": "10 mph",
-                "windDirection": "SW",
-                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
-                "shortForecast": "Partly Sunny",
-                "detailedForecast": "Partly sunny, with a high near 44. Southwest wind around 10 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-12-26T18:00:00-05:00",
+                "startTime": "2026-12-26T19:00:00-05:00",
                 "endTime": "2026-12-27T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 32,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 2
+                    "value": 0
                 },
-                "windSpeed": "3 to 9 mph",
+                "windSpeed": "6 to 14 mph",
                 "windDirection": "SW",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 32. Southwest wind 3 to 9 mph."
+                "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
+                "shortForecast": "Mostly Cloudy",
+                "detailedForecast": "Mostly cloudy, with a low around 32. Southwest wind 6 to 14 mph."
+            },
+            {
+                "number": 2,
+                "name": "Sunday",
+                "startTime": "2026-12-27T06:00:00-05:00",
+                "endTime": "2026-12-27T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 51,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 0
+                },
+                "windSpeed": "2 to 6 mph",
+                "windDirection": "S",
+                "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
+                "shortForecast": "Partly Sunny",
+                "detailedForecast": "Partly sunny, with a high near 51. South wind 2 to 6 mph."
             }
         ]
     },
-    "weather_report": "As the afternoon light softly drapes over Boston, the city basks in a gentle warmth, the high hovering near 44 degrees. The sky is a blend of soft blues and whites, the sun peeking through a patchwork of clouds that promises a day both cheery and temperate. A light southwest breeze brushes against the cheeks, carrying with it the faint whispers of the season\u2014inviting, yet a reminder that winter holds its breath just outside the door. The clarity of the day brings a sharpness to the outline of the skyline, and a yearning for the warmth nestled in cozy nooks.\n\nAs evening approaches, temperatures will retreat to a cooler 32, when the light shimmers into a quieter wakefulness. The gentle clouds will weave a comforting blanket over the stars that gradually emerge, a celestial audience to the unfolding night. For the discerning Bostonian, a layered outfit will serve well: a fine sweater beneath a warm jacket, paired with a scarf to ward off the chill\u2014perfect for a stroll along the river, where the reflections dance in the settling twilight, or perhaps a casual meeting at a beloved caf\u00e9. Yet, it\u2019s also a day to admire the beauty of the city before it surrenders to night, a time best spent exploring hidden corners or finding inspiration in the bustle of life that continues to thrive even under the cool of December.",
-    "color_code": "#A3C1E5",
-    "timestamp": "2026-12-26 15:08:37"
+    "weather_report": "As night blankets Boston, a gentle veil of cloud drifts across the sky, casting a muted glow over the city\u2019s twinkling lights. The air is crisp, with temperatures dipping down to a cool 32 degrees, a reminder of the winter season's embrace. A soft southwest wind whispers through the streets, encouraging passersby to don their coziest layers in preparation for the chill. The atmosphere feels contemplative, a perfect backdrop for a quiet evening stroll or perhaps a moment spent reflecting over a cup of tea in a favorite caf\u00e9.\n\nLooking ahead to Sunday, the horizon hints at a gradual warming as the sun peeks through the clouds, promising a high near 51 degrees. This shift invites a sense of ease, suggesting an opportunity to shed the heavier winter garments for lighter attire while remaining mindful of the breeze. It\u2019s a day well-suited for gentle outdoor activities, be it a leisurely walk around Boston Common or perhaps exploring the rich tapestry of shops and galleries that line the streets, each awaiting the touch of weekend wanderers. For families, this peaceful weather might beckon a visit to an art exhibit or a snug gathering with loved ones indoors.\n\nAs the night deepens, the serenity of the moment speaks to those who appreciate life\u2019s quieter pleasures, inviting all to embrace the gentle pause before the sun greets the new day.",
+    "color_code": "#555555",
+    "timestamp": "2026-12-26 19:27:21"
 }
