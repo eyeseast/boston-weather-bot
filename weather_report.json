@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-28T07:45:00+00:00",
-            "temperature_f": 41.0,
-            "temperature_c": 5,
-            "humidity": 93.248095448059,
-            "wind_speed_mph": 16.589592000000003,
-            "wind_direction": 330,
-            "description": "Cloudy"
+            "timestamp": "2026-12-28T15:40:00+00:00",
+            "temperature_f": 46.4,
+            "temperature_c": 8,
+            "humidity": 93.403401079213,
+            "wind_speed_mph": null,
+            "wind_direction": null,
+            "description": "Light Rain and Fog/Mist"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-12-28T03:00:00-05:00",
-                "endTime": "2026-12-28T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 39,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 47
-                },
-                "windSpeed": "8 to 13 mph",
-                "windDirection": "NE",
-                "icon": "https://api.weather.gov/icons/land/night/rain,50?size=medium",
-                "shortForecast": "Chance Light Rain",
-                "detailedForecast": "A chance of rain. Cloudy. Low around 39, with temperatures rising to around 47 overnight. Northeast wind 8 to 13 mph, with gusts as high as 25 mph. Chance of precipitation is 50%. New rainfall amounts less than a tenth of an inch possible."
-            },
-            {
-                "number": 2,
-                "name": "Monday",
-                "startTime": "2026-12-28T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-28T11:00:00-05:00",
                 "endTime": "2026-12-28T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 53,
@@ -48,15 +29,34 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 100
                 },
-                "windSpeed": "14 to 30 mph",
+                "windSpeed": "21 to 30 mph",
                 "windDirection": "NE",
                 "icon": "https://api.weather.gov/icons/land/day/rain,80/rain,100?size=medium",
                 "shortForecast": "Heavy Rain",
-                "detailedForecast": "Rain. Cloudy, with a high near 53. Northeast wind 14 to 30 mph, with gusts as high as 56 mph. Chance of precipitation is 100%. New rainfall amounts between 2 and 3 inches possible."
+                "detailedForecast": "Rain. Cloudy, with a high near 53. Northeast wind 21 to 30 mph, with gusts as high as 56 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-28T18:00:00-05:00",
+                "endTime": "2026-12-29T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 42,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 98
+                },
+                "windSpeed": "13 to 26 mph",
+                "windDirection": "N",
+                "icon": "https://api.weather.gov/icons/land/night/rain,100/rain,90?size=medium",
+                "shortForecast": "Heavy Rain",
+                "detailedForecast": "Rain. Cloudy, with a low around 42. North wind 13 to 26 mph, with gusts as high as 49 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
             }
         ]
     },
-    "weather_report": "As the night deepens over Boston, a shroud of clouds settles in, draping the city in a layer of muted gray. The temperature is gently climbing, hinting at the moisture in the air, while the whisper of wind carries a promise of rain. With the city poised to embrace a soaking, it\u2019s the sort of night that encourages a cooling warmth, perhaps beckoning a cozy blanket or an intimate gathering over warm beverages in the comfort of home. \n\nTomorrow dawns with relentless rain, transforming the city into a canvas of saturated hues. The temperatures will hover comfortably, but the forecast indicates a vigorous wind that will not only sweep across the skyline but also rattle the branches of the trees. Dressing for this day calls for waterproof layers\u2014a sturdy jacket, resilient footwear, and perhaps an umbrella that could withstand wind gusts threatening to turn it inside out. With the weather dictating a day of introspection, indoor pursuits take precedence; consider cozying up with a book at a local caf\u00e9, where the aroma of fresh coffee mingles with the sound of rain against the windows, or perhaps a leisurely visit to a museum where warmth prevails, and ground can be gained without fear of the storm looming outside.",
-    "color_code": "#4B4C4D",
-    "timestamp": "2026-12-28 03:15:23"
+    "weather_report": "In Boston, the day unfolds under a heavy shroud of gray, as rain falls steadily and winds whip through the streets with a relentless chill. A brisk northeast breeze brings with it a whisper of an arduous winter, causing the raindrops to dance in the air like fleeting memories. Visibility is shrouded in a thick mist, making familiar streets appear like distant dreams. As the clock inches toward midday, the atmosphere feels heavy, almost brooding, yet thoughtfully contemplative\u2014even the usual vibrant hum of the city seems hushed, as if nature is beckoning us to pause and listen.\n\nWith temperatures hovering in the low fifties, today's ensemble should prioritize warmth and protection against the elements. An impermeable jacket, coupled with a cozy sweater beneath, would serve one well, while sturdy boots can navigate the inevitable puddles that form on the sidewalks. Indoors, one might find solace in the aroma of freshly brewed coffee or embrace the soothing glow of a favorite novel, each word a refuge from the bleakness outside. For the wanderers, a stroll beneath an umbrella can be a meditative experience, the rhythm of rain resonating with the steady pulse of the city, echoing a symphony only the brave steps of a few can truly appreciate.",
+    "color_code": "#A1A1A1",
+    "timestamp": "2026-12-28 11:10:54"
 }
