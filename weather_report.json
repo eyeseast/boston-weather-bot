@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-30T07:55:00+00:00",
+            "timestamp": "2026-12-30T11:30:00+00:00",
             "temperature_f": 33.8,
             "temperature_c": 1,
-            "humidity": 74.639707050277,
-            "wind_speed_mph": 12.401928,
-            "wind_direction": 290,
-            "description": "Clear"
+            "humidity": 69.270470217067,
+            "wind_speed_mph": 24.884388,
+            "wind_direction": 310,
+            "description": "Cloudy"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2026-12-30T03:00:00-05:00",
-                "endTime": "2026-12-30T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 29,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 13
-                },
-                "windSpeed": "6 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 29. Northwest wind around 6 mph."
-            },
-            {
-                "number": 2,
-                "name": "Wednesday",
-                "startTime": "2026-12-30T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2026-12-30T07:00:00-05:00",
                 "endTime": "2026-12-30T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 36,
@@ -46,17 +27,36 @@
                 "temperatureTrend": null,
                 "probabilityOfPrecipitation": {
                     "unitCode": "wmoUnit:percent",
-                    "value": 39
+                    "value": 60
                 },
-                "windSpeed": "6 to 12 mph",
+                "windSpeed": "7 to 12 mph",
                 "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/snow,40/snow,30?size=medium",
+                "icon": "https://api.weather.gov/icons/land/day/snow,60/snow,30?size=medium",
                 "shortForecast": "Chance Light Snow",
-                "detailedForecast": "A chance of snow before 3pm. Mostly cloudy, with a high near 36. Northwest wind 6 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 40%. New snow accumulation of less than one inch possible."
+                "detailedForecast": "A chance of snow before 3pm. Partly sunny, with a high near 36. Northwest wind 7 to 12 mph, with gusts as high as 22 mph. Chance of precipitation is 60%. New snow accumulation of less than half an inch possible."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2026-12-30T18:00:00-05:00",
+                "endTime": "2026-12-31T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 24,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 1
+                },
+                "windSpeed": "8 mph",
+                "windDirection": "NW",
+                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
+                "shortForecast": "Mostly Clear",
+                "detailedForecast": "Mostly clear, with a low around 24. Northwest wind around 8 mph."
             }
         ]
     },
-    "weather_report": "As the clock ticks toward the early hours of the last day of December, Boston finds itself enveloped in a gentle murmur of clouds, a muted prelude to what the daylight hours will bring. The chill in the air bites softly, hinting at a low around 29 degrees, while a whispering northwest wind adds to the sense of briskness. Those awake now can sense the city is holding its breath, waiting for the chance of snow that looms over the day ahead. By the afternoon, expect a flirtation with the white stuff, albeit light\u2014less than an inch, but enough to dust the rooftops and awaken the senses.\n\nDressing for these conditions calls for layers that embrace warmth without sacrificing mobility. A sturdy coat paired with a knitted scarf and perhaps a woolen hat will serve the purpose well. The northwesterly breeze, fluttering between 6 to 12 mph, may feel sharp against exposed skin, so mittens or gloves could be wise companions for a midday stroll. Engaging with the day could mean seeking out a quiet nonchalance in the local coffee shop or browsing the shelves of a nearby bookstore where the warmth and the aroma of roasted beans provide a welcome escape. If the weather permits a brief venture outside, a meandering walk through one of Boston's historic parks could lend a certain charm to the turn of a new year, punctuated by the anticipation of snowy scenes.",
-    "color_code": "#A8B4B1",
-    "timestamp": "2026-12-30 03:13:19"
+    "weather_report": "As day breaks over Boston on this brisk December morning, the air carries a crispness that hints at the fleeting remnants of winter's chill. Clouds linger, casting a muted gray palette over the skyline, with just a whisper of snow having graced the ground early in the day. Though the new snow may be scant, hovering near a half-inch, its delicate touch is still a reminder of the season's embrace. The northwest wind dances through the streets, causing a gentle rustle among the bare trees, while the chill suggests an outfit of layered flannel, a cozy scarf, and perhaps a warm hat to fend off the biting breeze.\n\nAs the sun makes slow inroads towards visibility, the promise of partly sunny skies later offers a welcome reprieve. The anticipated clarity will begin to emerge, inviting urban explorers out into the streets. Perhaps one might meander along the historic Freedom Trail, where the hushed whispers of history intertwine with the winter air, or find respite in a local caf\u00e9, savoring a steaming cup of coffee while watching the world pass by through fogged windows. The limited visibility and chill create an atmosphere, tinged with quiet contemplation, making today a perfect time to embrace the simple pleasures of the season, whether wrapped in a good book or tucked away in the comfort of your favorite nook as the day unveils its hidden charms.",
+    "color_code": "#A8B2C5",
+    "timestamp": "2026-12-30 07:13:36"
 }
