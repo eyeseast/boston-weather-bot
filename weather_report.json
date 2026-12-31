@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2026-12-30T19:40:00+00:00",
-            "temperature_f": 37.4,
-            "temperature_c": 3,
-            "humidity": 60.059538976411,
-            "wind_speed_mph": 41.39344800000001,
-            "wind_direction": 290,
-            "description": "Cloudy"
+            "timestamp": "2026-12-31T00:00:00+00:00",
+            "temperature_f": 35.6,
+            "temperature_c": 2,
+            "humidity": 55.433765044563,
+            "wind_speed_mph": null,
+            "wind_direction": null,
+            "description": "Clear"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "This Afternoon",
-                "startTime": "2026-12-30T15:00:00-05:00",
-                "endTime": "2026-12-30T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 35,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 2
-                },
-                "windSpeed": "12 mph",
-                "windDirection": "W",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny, with a high near 35. West wind around 12 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2026-12-30T18:00:00-05:00",
+                "startTime": "2026-12-30T19:00:00-05:00",
                 "endTime": "2026-12-31T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 24,
@@ -48,15 +29,34 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 0
                 },
-                "windSpeed": "5 to 8 mph",
+                "windSpeed": "9 mph",
                 "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/night/few?size=medium",
-                "shortForecast": "Mostly Clear",
-                "detailedForecast": "Mostly clear, with a low around 24. Northwest wind 5 to 8 mph."
+                "icon": "https://api.weather.gov/icons/land/night/skc?size=medium",
+                "shortForecast": "Clear",
+                "detailedForecast": "Clear, with a low around 24. Northwest wind around 9 mph, with gusts as high as 23 mph."
+            },
+            {
+                "number": 2,
+                "name": "Thursday",
+                "startTime": "2026-12-31T06:00:00-05:00",
+                "endTime": "2026-12-31T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 40,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 0
+                },
+                "windSpeed": "5 to 10 mph",
+                "windDirection": "NW",
+                "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
+                "shortForecast": "Mostly Sunny",
+                "detailedForecast": "Mostly sunny, with a high near 40. Northwest wind 5 to 10 mph, with gusts as high as 22 mph."
             }
         ]
     },
-    "weather_report": "In Boston, this afternoon unfolds with a delightful play of sunlight weaving through largely clear skies. The temperature is poised at a brisk thirty-five, a promise of winter's crisp embrace as a light westward breeze teases the air. As daylight wanes into evening, the clarity of the atmosphere remains with mostly clear skies, the temperature drawing down to a cozy twenty-four under a gentle northwest wind\u2014an invitation to enjoy the serenity of a late December afternoon.\n\nThe scene beckons you to layer yourself thoughtfully, perhaps donning a warm sweater beneath a favorite coat, with a scarf to catch the stray winds. Those who wander the tree-lined streets or enjoy a quiet stroll along the waterfront can look forward to the subtle rustle of leaves and the evocative scent of winter\u2019s breath. It\u2019s a splendid time to tuck into a local caf\u00e9, where the aroma of freshly brewed coffee mingles with sweet pastries, or perhaps indulge in a quiet moment of reflection at a park, where nature softly embraces the chill. As the light begins to dip, revel in the calm beauty of the early evening, for there's a serene magic in a Boston winter sky.",
-    "color_code": "#A7C9E0",
-    "timestamp": "2026-12-30 15:10:24"
+    "weather_report": "As night enfolds Boston, the stars twinkle overhead, casting a gentle glow upon a city at ease. The air is crisp, a refreshing chill that whispers of winter's embrace. With temperatures dipping to around 24 degrees, you may feel the bite of the northwest wind, which dances around 9 mph, occasionally gusting, pulling at your coat, urging you to bundle up in layers. Tonight is clear and quiet, the kind of evening that invites introspection or a stroll, wrapped in a scarf, each breath visible in the cold air.\n\nTransitioning to tomorrow, the dawn will break with a soft light, promising mostly sunny skies and a high of approximately 40. The gentle northwest breeze will provide just enough coolness to remind you of winter, yet not so brisk as to diminish the allure of a walk along the Charles River, or perhaps a visit to one of Boston's cozy cafes. As the day rolls on, layer yourself in a warm sweater, complemented by a sturdy coat and comfortable shoes, perfect for meandering through the eclectic streets or enjoying a warm drink on a patio. There\u2019s a certain charm to this midwinter day, where the clear air invites you to look up and admire the vastness of the sky. \n\nThe landscape may reveal its beauty in simplicity, where the ordinary becomes extraordinary in that exhilarating chill\u2014a day to breathe deeply and appreciate the art of being present.",
+    "color_code": "#A4C8E1",
+    "timestamp": "2026-12-30 19:25:11"
 }
