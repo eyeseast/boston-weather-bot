@@ -7,10 +7,10 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2027-01-01T07:25:00+00:00",
-            "temperature_f": 28.4,
-            "temperature_c": -2,
-            "humidity": 74.09027171839,
+            "timestamp": "2027-01-01T11:30:00+00:00",
+            "temperature_f": 26.6,
+            "temperature_c": -3,
+            "humidity": 86.076383684482,
             "wind_speed_mph": 0.0,
             "wind_direction": 0,
             "description": "Clear"
@@ -18,27 +18,8 @@
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2027-01-01T03:00:00-05:00",
-                "endTime": "2027-01-01T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 24,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "windSpeed": "3 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/night/sct?size=medium",
-                "shortForecast": "Partly Cloudy",
-                "detailedForecast": "Partly cloudy, with a low around 24. Northwest wind around 3 mph."
-            },
-            {
-                "number": 2,
                 "name": "New Year's Day",
-                "startTime": "2027-01-01T06:00:00-05:00",
+                "startTime": "2027-01-01T07:00:00-05:00",
                 "endTime": "2027-01-01T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 42,
@@ -53,10 +34,29 @@
                 "icon": "https://api.weather.gov/icons/land/day/few?size=medium",
                 "shortForecast": "Sunny",
                 "detailedForecast": "Sunny, with a high near 42. Northwest wind around 2 mph."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2027-01-01T18:00:00-05:00",
+                "endTime": "2027-01-02T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 28,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 6
+                },
+                "windSpeed": "2 mph",
+                "windDirection": "N",
+                "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
+                "shortForecast": "Mostly Cloudy",
+                "detailedForecast": "Mostly cloudy, with a low around 28. North wind around 2 mph."
             }
         ]
     },
-    "weather_report": "The start of this New Year's Day in Boston ushers in a tranquil and crisp morning, wrapped in a cloak of serenity. The air, frigid and invigorating, carries a whisper of the previous night's chill, perfectly encapsulated in the partly cloudy sky. With clear visibility announcing the day ahead, the sun seems poised to bestow its brilliant warmth upon the city. Despite the gentle northwest winds keeping things brisk, the promise of a sunny afternoon beckons one out into the world.\n\nDressing for this day calls for the thoughtful layering of warmth\u2014perhaps a cozy wool sweater under a sturdy coat, complemented by a stylish scarf to fend off the biting cold. As the sun climbs higher, one might find pleasure in understated activities: a leisurely stroll along the Charles, observing the tranquil water reflecting the brilliant hues of the sky, or perhaps a quiet visit to a local caf\u00e9, where one can sip on a steaming beverage while watching the world awaken in a dance of movement and laughter. The day holds potential for quiet contemplation or simple interactions, making it a beautiful canvas for gentle explorations or cherished conversations.",
-    "color_code": "#A5B8D1",
-    "timestamp": "2027-01-01 03:13:19"
+    "weather_report": "As the sun begins to unveil its gentle warmth over Boston, the city is waking to a serene New Year\u2019s Day. The air is crisp, with a chill that clings just enough to remind you it\u2019s January. The forecast speaks of a day painted in clear, sunny hues, where the skies remain untroubled by clouds, allowing the sun to cast its soft golden light over the city\u2019s historic buildings and shimmering waters. Tonight, the evening will dress Boston in a cloak of clouds, the temperature dipping into a cooler embrace, but for now, the day is poised to be pleasant, with only a whisper of a northwest breeze.\n\nDressing for this delightful day calls for layers, perhaps a cozy scarf and a light jacket to fend off the slight morning nip. As you wander through the quiet streets, the atmosphere invites you to take a leisurely stroll by the Charles River, where the reflections dance against the water, or enjoy a warm cup of coffee at a beloved caf\u00e9. The tranquility of the day beckons for simple joys; maybe finding a quiet spot to read or indulging in a casual brunch with friends, where laughter mingles with the aroma of freshly baked pastries. Such moments, wrapped in the warmth of companionship and the soft glow of winter sunlight, capture the essence of this New Year\u2019s Day in Boston.",
+    "color_code": "#A9C0E8",
+    "timestamp": "2027-01-01 07:13:55"
 }
