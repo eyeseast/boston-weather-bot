@@ -7,38 +7,19 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2027-01-02T06:53:00+00:00",
-            "temperature_f": 28.94,
-            "temperature_c": -1.7,
-            "humidity": 84.934853406073,
-            "wind_speed_mph": 0.0,
-            "wind_direction": 0,
-            "description": "Mostly Cloudy"
+            "timestamp": "2027-01-02T11:05:00+00:00",
+            "temperature_f": 30.2,
+            "temperature_c": -1,
+            "humidity": 74.275253880025,
+            "wind_speed_mph": 12.401928,
+            "wind_direction": 350,
+            "description": "Cloudy"
         },
         "forecast": [
             {
                 "number": 1,
-                "name": "Overnight",
-                "startTime": "2027-01-02T03:00:00-05:00",
-                "endTime": "2027-01-02T06:00:00-05:00",
-                "isDaytime": false,
-                "temperature": 28,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 1
-                },
-                "windSpeed": "3 mph",
-                "windDirection": "N",
-                "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
-                "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 28. North wind around 3 mph."
-            },
-            {
-                "number": 2,
-                "name": "Saturday",
-                "startTime": "2027-01-02T06:00:00-05:00",
+                "name": "Today",
+                "startTime": "2027-01-02T07:00:00-05:00",
                 "endTime": "2027-01-02T18:00:00-05:00",
                 "isDaytime": true,
                 "temperature": 39,
@@ -53,10 +34,29 @@
                 "icon": "https://api.weather.gov/icons/land/day/bkn?size=medium",
                 "shortForecast": "Mostly Cloudy",
                 "detailedForecast": "Mostly cloudy, with a high near 39. North wind 3 to 9 mph."
+            },
+            {
+                "number": 2,
+                "name": "Tonight",
+                "startTime": "2027-01-02T18:00:00-05:00",
+                "endTime": "2027-01-03T06:00:00-05:00",
+                "isDaytime": false,
+                "temperature": 26,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 4
+                },
+                "windSpeed": "5 to 9 mph",
+                "windDirection": "N",
+                "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
+                "shortForecast": "Mostly Cloudy",
+                "detailedForecast": "Mostly cloudy, with a low around 26. North wind 5 to 9 mph."
             }
         ]
     },
-    "weather_report": "As dawn stretches its fingers across Boston, the city awakens beneath a shroud of clouds, a soft gray blanket that may figure in more dreams than daylight. The air is crisp, carrying a chill that whispers of winter\u2019s lingering presence, with temperatures hovering around the 28-degree mark. The north wind, gentle and contemplative, winds through the streets, barely rustling the bare trees or sending a shiver to those bundled against the cold.\n\nAs the day unfurls, it promises little warmth from the sun, peeking shyly behind the clouds, with a predicted high near 39. It\u2019s a day best suited for a sturdy coat and perhaps a knitted scarf, layers that provide both comfort and warmth against the nipping breeze. Activities might find their roots in the more introspective side of life\u2014perhaps a quiet stroll through the snow-dusted Common or a visit to a cozy caf\u00e9 where one can indulge in a warm drink and the sweet aroma of baked goods. Those feeling adventurous might appreciate the brisk air perfect for a jog along the embankment, invigorated by the tranquility and soft rustling of winter. \n\nToday in Boston leans into the serene offerings of a winter\u2019s day, where the clang of a distant church bell and the muted tones of the world invite contemplation. The city waits patiently for the brilliance of spring, but for now, it embraces the subtle beauty of its chilled narrative.",
-    "color_code": "#A0A0A0",
-    "timestamp": "2027-01-02 03:11:40"
+    "weather_report": "As dawn breaks over Boston, the sky reveals a muted palette of gray, with clouds draped across the city like a heavy, soft blanket. The air holds a crispness, a coolness that brushes against the skin. The forecast suggests a high of 39 degrees, a stark reminder of winter's chill, while gentle winds from the north weave their way through the streets, carrying whispers of an impending day nestled in clouds. Tonight promises the same, with temperatures dipping to a low of 26, reinforcing that warm layers will be your ally if venturing out.\n\nGiven this weather, the day ahead paints a picture that is decidedly unremarkable yet quietly compelling. One might find solace in layers of wool and cotton, perhaps a coat wrapped snugly around and a scarf to ward off the brisk embrace of the wind. The light may be dim, but it still beckons for a stroll among the nearly empty streets, where reflections of faint city lights peek through the fog, creating an almost dreamlike atmosphere. Consider a visit to a cozy caf\u00e9, where the comfort of warmth will feel especially inviting, or perhaps a bookstore, where hours can be lost among the pages of new tales. Today might not be a theatrical display of brilliant sun or dramatic flurries, but it whispers of quiet moments, the kind that linger in the memory long after they pass.",
+    "color_code": "#A4B3B2",
+    "timestamp": "2027-01-02 07:11:57"
 }
