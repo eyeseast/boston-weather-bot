@@ -7,10 +7,10 @@
             "longitude": -71.133
         },
         "current_conditions": {
-            "timestamp": "2027-01-01T19:35:00+00:00",
-            "temperature_f": 42.8,
-            "temperature_c": 6,
-            "humidity": 38.77798822337,
+            "timestamp": "2027-01-01T23:55:00+00:00",
+            "temperature_f": 30.2,
+            "temperature_c": -1,
+            "humidity": 86.289933081164,
             "wind_speed_mph": 0.0,
             "wind_direction": 0,
             "description": "Clear"
@@ -18,27 +18,8 @@
         "forecast": [
             {
                 "number": 1,
-                "name": "New Year's Day",
-                "startTime": "2027-01-01T15:00:00-05:00",
-                "endTime": "2027-01-01T18:00:00-05:00",
-                "isDaytime": true,
-                "temperature": 41,
-                "temperatureUnit": "F",
-                "temperatureTrend": null,
-                "probabilityOfPrecipitation": {
-                    "unitCode": "wmoUnit:percent",
-                    "value": 0
-                },
-                "windSpeed": "1 mph",
-                "windDirection": "NW",
-                "icon": "https://api.weather.gov/icons/land/day/sct?size=medium",
-                "shortForecast": "Mostly Sunny",
-                "detailedForecast": "Mostly sunny, with a high near 41. Northwest wind around 1 mph."
-            },
-            {
-                "number": 2,
                 "name": "Tonight",
-                "startTime": "2027-01-01T18:00:00-05:00",
+                "startTime": "2027-01-01T19:00:00-05:00",
                 "endTime": "2027-01-02T06:00:00-05:00",
                 "isDaytime": false,
                 "temperature": 28,
@@ -48,15 +29,34 @@
                     "unitCode": "wmoUnit:percent",
                     "value": 6
                 },
-                "windSpeed": "2 mph",
-                "windDirection": "N",
+                "windSpeed": "3 mph",
+                "windDirection": "NW",
                 "icon": "https://api.weather.gov/icons/land/night/bkn?size=medium",
                 "shortForecast": "Mostly Cloudy",
-                "detailedForecast": "Mostly cloudy, with a low around 28. North wind around 2 mph."
+                "detailedForecast": "Mostly cloudy, with a low around 28. Northwest wind around 3 mph."
+            },
+            {
+                "number": 2,
+                "name": "Saturday",
+                "startTime": "2027-01-02T06:00:00-05:00",
+                "endTime": "2027-01-02T18:00:00-05:00",
+                "isDaytime": true,
+                "temperature": 40,
+                "temperatureUnit": "F",
+                "temperatureTrend": null,
+                "probabilityOfPrecipitation": {
+                    "unitCode": "wmoUnit:percent",
+                    "value": 15
+                },
+                "windSpeed": "3 to 10 mph",
+                "windDirection": "N",
+                "icon": "https://api.weather.gov/icons/land/day/bkn/snow,20?size=medium",
+                "shortForecast": "Mostly Cloudy then Slight Chance Light Snow",
+                "detailedForecast": "A slight chance of snow between noon and 1pm. Mostly cloudy, with a high near 40. North wind 3 to 10 mph. Chance of precipitation is 20%."
             }
         ]
     },
-    "weather_report": "In the heart of Boston, the afternoon unfolds beneath a mostly sunny sky, lending an aura of crisp clarity to the landscape. The air is serene and still, a whisper of a breeze drifting lazily northwest. As the sun hovers in its afternoon throne, a gentle warmth, though tempered by seasonal chill, invites a sense of calm reflective scrolling through the day\u2019s possibilities. The forecast hints at a drop as twilight approaches, so the evening will usher in a cloak of cloud cover, wrapping the city in a serenity that makes one think of quiet conversations and warm homes.\n\nFor today, one may wish to don layers\u2014a light sweater beneath a warm coat, perhaps a scarf to wrap around stubborn breezes that dare to nip at exposed skin. The languorous nature of the weather suggests an afternoon stroll through the cobbled streets of Beacon Hill or a leisurely stop at a neighborhood caf\u00e9, where a steaming cup could offer solace against the evening's impending chill. As the sun dips lower in the sky, the city's charm is accentuated, perfect for unwinding or sharing moments with friends, lingering over shared laughter and stories as night begins to fall gently over Boston.",
-    "color_code": "#A5C4E3",
-    "timestamp": "2027-01-01 15:09:20"
+    "weather_report": "As the evening settles over Boston, a chill drapes the city, with clouds gently obscuring the stars. The temperature is retreating to around 28 degrees, a reminder that winter is firmly established. A whisper of wind brushes past, barely noticeable but present, as the lights of the city twinkle like distant constellations, painting a picture of warmth amid the cold. Tonight feels contemplative, a good moment to bundle up in a cozy scarf and a warm coat, perhaps indulging in a comforting cup of tea while looking out into the softly illuminated streets or spending time wrapped in the embrace of a favorite book.\n\nAs dawn approaches tomorrow, a fleeting chance of snow flurries may decorate the day, adding a quiet charm to the otherwise mostly cloudy skies. Expect a high creeping up to a temperate 40 degrees, an invitation for a stroll through the neighborhood or a visit to one of Boston's inviting cafes. The gentle north wind will keep things brisk, so a knit hat and gloves would be wise companions as you navigate the winter landscape, where the faint promise of snow might sprinkle joy into the mundane. Engaging with the world or simply indulging in quiet reflection seems prudent, allowing the day to unfold like the delicate patterns of snowflakes\u2014each one unique yet part of the same beautiful tapestry.",
+    "color_code": "#A5A8B5",
+    "timestamp": "2027-01-01 19:23:43"
 }
